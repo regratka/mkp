@@ -462,7 +462,7 @@
 ;FUN_10014bb0;0x10014bb0;0x1d4;__thiscall;;int;void*;int
 ;FUN_10014d90;0x10014d90;0x266;__thiscall;;int;int;int
 ;FUN_10015000;0x10015000;0x1e;__thiscall;;uint*;void*;uchar
-;FUN_10015020;0x10015020;0x47;__thiscall;;uchar;void*;char
+;std::string::_Tidy;0x10015020;0x47;__thiscall;;uchar;void*;char
 ;FUN_10015070;0x10015070;0x47;__thiscall;;uchar;void*;uint;char
 ;FUN_100150c0;0x100150c0;0x3b;__thiscall;;uint*;void*;uint
 ;FUN_10015100;0x10015100;0x20;__fastcall;;int;int
@@ -496,13 +496,13 @@
 ;FUN_10015710;0x10015710;0x21;__fastcall;;int;int
 ;FUN_10015740;0x10015740;0x2e;__stdcall;;void*;void*;void*;void*
 ;FUN_10015770;0x10015770;0x9c;__thiscall;;void*;void*;uint*;uint
-;FUN_10015810;0x10015810;0x11;__thiscall;;uchar;void*;int
+;std::string::_Eos;0x10015810;0x11;__thiscall;;uchar;void*;int
 ;std::string::_Freeze;0x10015830;0x76;__thiscall;;uchar;void*
-;FUN_100158b0;0x100158b0;0x118;__thiscall;;uint;void*;uint;char
+;std::string::_Grow;0x100158b0;0x118;__thiscall;;uint;void*;uint;char
 ;FUN_100159d0;0x100159d0;0xc9;__fastcall;;uchar;void*
 ;FUN_10015aa0;0x10015aa0;0xe0;__thiscall;;uchar;void*;int;int
 ;FUN_10015b80;0x10015b80;0x4c;__fastcall;;uint*;uint*
-;FUN_10015bd0;0x10015bd0;0x59;__stdcall;;uchar;uint
+;std::string::_Copy;0x10015bd0;0x59;__stdcall;;uchar;uint
 ;Catch@10015c29;0x10015c29;0x21;__stdcall;;uchar*
 ;FUN_10015c50;0x10015c50;0x87;__stdcall;;uchar
 ;FUN_10015ce0;0x10015ce0;0x58;__fastcall;;uchar;int
@@ -2346,7 +2346,7 @@
 ?AddToken@CParticleEmitterTokenizer@@AAEXVCParticleEmitterToken@@@Z;CParticleEmitterTokenizer::AddToken;0x1006a2e0;0xad;__thiscall;;void;CParticleEmitterTokenizer*;CParticleEmitterToken
 ?Tokenize@CParticleEmitterTokenizer@@QAEXPBD@Z;CParticleEmitterTokenizer::Tokenize;0x1006a390;0x528;__thiscall;;void;CParticleEmitterTokenizer*;char*
 ;FUN_1006a8d0;0x1006a8d0;0x11a;__thiscall;;uchar*;void*;uchar*
-;FUN_1006a9f0;0x1006a9f0;0xc7;__thiscall;;void*;void*;uint;uchar
+;std::string::append;0x1006a9f0;0xc7;__thiscall;;void*;void*;uint;uchar
 ;std::string::find;0x1006aac0;0x82;__thiscall;;uint;void*;char*;uint;uint
 ;FUN_1006ab50;0x1006ab50;0x3ac;__thiscall;;uchar;void*;cMagGameObject*;uint;cMagUtility*
 ;FUN_1006af40;0x1006af40;0xa;__stdcall;;uchar
@@ -4894,7 +4894,7 @@
 ;FUN_10102692;0x10102692;0x42;__fastcall;;uchar;void*
 ;FUN_101026d4;0x101026d4;0x7e;__fastcall;;uint;uint
 ;FUN_10102770;0x10102770;0x15;__stdcall;;uchar
-;FUN_10102785;0x10102785;0x59;__stdcall;;uchar
+;_Xlen;0x10102785;0x59;__stdcall;;uchar
 ;FUN_101027df;0x101027df;0x64;__stdcall;;uint*
 ;FUN_10102843;0x10102843;0x3d;__stdcall;;uchar
 ;FUN_10102880;0x10102880;0x1d;__fastcall;;uchar;int

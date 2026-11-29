@@ -315,14 +315,76 @@ void CParticleEmitterTokenizer::AddToken(CParticleEmitterToken param_1) {
 	}
 }
 
+
+
 /* 1006A390-1006A8B8 00528	*/
 void CParticleEmitterTokenizer::Tokenize(const char* param_1) {
-	std::string local_d84;
+	int state = 1;
 	CParticleEmitterToken local_d6c;
-	if (param_1[0] == '\0') {
-		AddToken(local_d6c);
-		return;
+
+/*
+1 - start
+2
+3 - quote
+4 - comment
+*/
+
+	while (*param_1 != 0) {
+		switch (state) {
+			case 1:
+				if (isspace(*param_1) == 0) {
+					local_d6c.unk_d4c += *param_1;
+					if (*param_1 == '/' && param_1[1] == '/') {
+						state = 4;
+					} else if (*param_1 == '\"') {
+						state = 3;
+					} else {
+						state = 2;
+					}
+				}
+				break;
+			case 2:
+				if (isspace(*param_1) == 0) {
+					if (*param_1 == '/') {
+						if (param_1[1] == '/') {
+							state = 4;
+							break;
+						}
+					} else if (*param_1 != '(' && *param_1 != ')' && *param_1 != ',' 
+							&& *param_1 != '\"' && *param_1 != '{' && *param_1 != '}') {
+						local_d6c.unk_d4c += *param_1;
+						break;
+					}
+					DetermineTokenType(local_d6c);
+					AddToken(local_d6c);
+					if (*param_1 == '\"') {
+						state = 3;
+					} else {
+						AddToken(local_d6c);
+						local_d6c.unk_d4c = "";
+					}
+				} else {
+					AddToken(local_d6c);
+					state = 1;
+				}
+				break;
+			case 3:
+				local_d6c.unk_d4c += *param_1;
+				if (*param_1 == '\"') {
+					AddToken(local_d6c);
+					state = 1;
+				}
+				break;
+			case 4:
+				if (*param_1 == '\n') {
+					local_d6c.unk_d4c = "";
+					state = 1;
+				}
+				break;
+		}
+		param_1++;
 	}
+	AddToken(local_d6c);
 
 
 }
