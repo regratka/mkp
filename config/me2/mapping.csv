@@ -2344,8 +2344,8 @@
 ?ProcessTime@CParticleEmitterTokenizer@@SA_NAAV?$CMinMax@M@@AA_NMMAAPAVCParticleEmitterToken@@2@Z;CParticleEmitterTokenizer::ProcessTime;0x10069390;0x179;__cdecl;;bool;CMinMax<float>*;bool*;float;float;CParticleEmitterToken**;CParticleEmitterToken**
 ?DetermineTokenType@CParticleEmitterTokenizer@@AAEXAAVCParticleEmitterToken@@@Z;CParticleEmitterTokenizer::DetermineTokenType;0x10069510;0xdcb;__thiscall;;void;CParticleEmitterTokenizer*;CParticleEmitterToken&
 ?AddToken@CParticleEmitterTokenizer@@AAEXVCParticleEmitterToken@@@Z;CParticleEmitterTokenizer::AddToken;0x1006a2e0;0xad;__thiscall;;void;CParticleEmitterTokenizer*;CParticleEmitterToken
-?Tokenize@CParticleEmitterTokenizer@@QAEXPBD@Z;CParticleEmitterTokenizer::Tokenize;0x1006a390;0x528;__thiscall;;void;CParticleEmitterTokenizer*;char*
-;FUN_1006a8d0;0x1006a8d0;0x11a;__thiscall;;uchar*;void*;uchar*
+?Tokenize@CParticleEmitterTokenizer@@QAEXPBD@Z;CParticleEmitterTokenizer::Tokenize;0x1006a390;0x538;__thiscall;;void;CParticleEmitterTokenizer*;char*
+;std::string::basic_string;0x1006a8d0;0x11a;__thiscall;;uchar*;void*;uchar*
 ;std::string::append;0x1006a9f0;0xc7;__thiscall;;void*;void*;uint;uchar
 ;std::string::find;0x1006aac0;0x82;__thiscall;;uint;void*;char*;uint;uint
 ;FUN_1006ab50;0x1006ab50;0x3ac;__thiscall;;uchar;void*;cMagGameObject*;uint;cMagUtility*

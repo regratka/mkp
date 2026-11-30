@@ -316,10 +316,16 @@ void CParticleEmitterTokenizer::AddToken(CParticleEmitterToken param_1) {
 }
 
 
+enum TokenState {
+	VAL_1 = 1,
+	VAL_2 = 2,
+	VAL_3 = 3,
+	VAL_4 = 4
+};
 
 /* 1006A390-1006A8B8 00528	*/
 void CParticleEmitterTokenizer::Tokenize(const char* param_1) {
-	int state = 1;
+	TokenState state = VAL_1;
 	CParticleEmitterToken local_d6c;
 
 /*
@@ -329,63 +335,65 @@ void CParticleEmitterTokenizer::Tokenize(const char* param_1) {
 4 - comment
 */
 
-	while (*param_1 != 0) {
+	for (const char* c = param_1; *c != '\0'; c++) {
 		switch (state) {
-			case 1:
-				if (isspace(*param_1) == 0) {
-					local_d6c.unk_d4c += *param_1;
-					if (*param_1 == '/' && param_1[1] == '/') {
-						state = 4;
-					} else if (*param_1 == '\"') {
-						state = 3;
+			case VAL_1:
+				if (isspace(*c) == 0) {
+					local_d6c.unk_d4c = *c;
+					if (*c == '/' && c[1] == '/') {
+						state = VAL_4;
+					} else if (*c == '\"') {
+						state = VAL_3;
 					} else {
-						state = 2;
+						state = VAL_2;
 					}
 				}
 				break;
-			case 2:
-				if (isspace(*param_1) == 0) {
-					if (*param_1 == '/') {
-						if (param_1[1] == '/') {
-							state = 4;
-							break;
-						}
-					} else if (*param_1 != '(' && *param_1 != ')' && *param_1 != ',' 
-							&& *param_1 != '\"' && *param_1 != '{' && *param_1 != '}') {
-						local_d6c.unk_d4c += *param_1;
+			case VAL_2:
+				if (isspace(*c) != 0) {
+					AddToken(local_d6c);
+					state = VAL_1;
+					break;
+				}
+
+				if (*c != '(' && *c != ')' && *c != ',' && *c != '\"'
+						 && *c != '{' && *c != '}' && *c != '/') {
+					local_d6c.unk_d4c += *c;
+					break;
+				}
+
+				if (*c == '/') {
+					if (c[1] == '/') {
+						state = VAL_4;
 						break;
 					}
-					DetermineTokenType(local_d6c);
-					AddToken(local_d6c);
-					if (*param_1 == '\"') {
-						state = 3;
-					} else {
-						AddToken(local_d6c);
-						local_d6c.unk_d4c = "";
-					}
+				} 
+
+				// DetermineTokenType(local_d6c); probably uncommented
+				AddToken(local_d6c);
+				if (*c == '\"') {
+					state = VAL_3;
 				} else {
+					local_d6c.unk_d4c = c[1];
 					AddToken(local_d6c);
-					state = 1;
-				}
-				break;
-			case 3:
-				local_d6c.unk_d4c += *param_1;
-				if (*param_1 == '\"') {
-					AddToken(local_d6c);
-					state = 1;
-				}
-				break;
-			case 4:
-				if (*param_1 == '\n') {
 					local_d6c.unk_d4c = "";
-					state = 1;
+				}
+				break;
+			case VAL_4:
+				if (*c == '\n') {
+					local_d6c.unk_d4c = "";
+					state = VAL_1;
+				}
+				break;
+			case VAL_3:
+				local_d6c.unk_d4c += *c;
+				if (*c == '\"') {
+					AddToken(local_d6c);
+					state = VAL_1;
 				}
 				break;
 		}
-		param_1++;
 	}
 	AddToken(local_d6c);
-
-
 }
 
