@@ -316,83 +316,75 @@ void CParticleEmitterTokenizer::AddToken(CParticleEmitterToken param_1) {
 }
 
 
-enum TokenState {
-	VAL_1 = 1,
-	VAL_2 = 2,
-	VAL_3 = 3,
-	VAL_4 = 4
+enum TokenizationState {
+	EMPTY = 1,
+	PROCESSING = 2,
+	QUOTE_SECTION = 3,
+	COMMENT_SECTION = 4
 };
 
 /* 1006A390-1006A8B8 00528	*/
 void CParticleEmitterTokenizer::Tokenize(const char* param_1) {
-	TokenState state = VAL_1;
+	TokenizationState state = EMPTY;
+	const char* c = param_1;
 	CParticleEmitterToken local_d6c;
-
-/*
-1 - start
-2
-3 - quote
-4 - comment
-*/
-
-	for (const char* c = param_1; *c != '\0'; c++) {
+	
+	while (*c != '\0') {
 		switch (state) {
-			case VAL_1:
+			case EMPTY:
 				if (isspace(*c) == 0) {
 					local_d6c.unk_d4c = *c;
 					if (*c == '/' && c[1] == '/') {
-						state = VAL_4;
+						state = COMMENT_SECTION;
 					} else if (*c == '\"') {
-						state = VAL_3;
+						state = QUOTE_SECTION;
 					} else {
-						state = VAL_2;
+						state = PROCESSING;
 					}
 				}
 				break;
-			case VAL_2:
+			case PROCESSING:
 				if (isspace(*c) != 0) {
 					AddToken(local_d6c);
-					state = VAL_1;
+					state = EMPTY;
 					break;
 				}
-
 				if (*c != '(' && *c != ')' && *c != ',' && *c != '\"'
 						 && *c != '{' && *c != '}' && *c != '/') {
 					local_d6c.unk_d4c += *c;
 					break;
 				}
-
 				if (*c == '/') {
 					if (c[1] == '/') {
-						state = VAL_4;
+						state = COMMENT_SECTION;
 						break;
 					}
 				} 
-
-				// DetermineTokenType(local_d6c); probably uncommented
+				DetermineTokenType(local_d6c);
 				AddToken(local_d6c);
 				if (*c == '\"') {
-					state = VAL_3;
+					state = QUOTE_SECTION;
 				} else {
-					local_d6c.unk_d4c = c[1];
+					local_d6c.unk_d4c = c[0];
 					AddToken(local_d6c);
 					local_d6c.unk_d4c = "";
 				}
 				break;
-			case VAL_4:
+			case COMMENT_SECTION:
 				if (*c == '\n') {
 					local_d6c.unk_d4c = "";
-					state = VAL_1;
+					state = EMPTY;
 				}
 				break;
-			case VAL_3:
+			case QUOTE_SECTION:
 				local_d6c.unk_d4c += *c;
 				if (*c == '\"') {
 					AddToken(local_d6c);
-					state = VAL_1;
+					state = EMPTY;
 				}
 				break;
 		}
+		c++;
 	}
 	AddToken(local_d6c);
 }
