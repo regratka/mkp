@@ -1,66 +1,6 @@
 #include "CParticleEmitter.h"
 
-/* 10020570-10020578 00008	*/
-void CParticleEmitter::Pause() {
-}
 
-/* 10020580-100205DB 0005B	*/
-void CParticleEmitter::Stop() {
-}
-
-/* 100205E0-100205E7 00007	*/
-bool CParticleEmitter::IsRunning() {
-	return 0;
-}
-
-/* 100205F0-10020643 00053	*/
-void CParticleEmitter::DeleteAllParticles() {
-}
-
-/* 10020650-10020674 00024	*/
-CMinMax<D3DXVECTOR3> CParticleEmitter::GetPosRange(uint* param_1) {
-	return CMinMax<D3DXVECTOR3>(0,0);
-}
-
-/* 10020680-10020698 00018	*/
-void CParticleEmitter::SetPosRange(CMinMax<D3DXVECTOR3>* param_1) {
-}
-
-/* 100206A0-100206A7 00007	*/
-int CParticleEmitter::GetVBSize() {
-	return 0;
-}
-
-/* 100206B0-100206BD 0000D	*/
-void CParticleEmitter::SetVBSize(int param_1) {
-}
-
-/* 100206C0-100206E9 00029	*/
-void CParticleEmitter::Reset() {
-}
-
-/* 100206F0-10020721 00031	*/
-int CParticleEmitter::GetNumActiveParticles() {
-	return 0;
-}
-
-/* 10020730-1002073D 0000D	*/
-void CParticleEmitter::EnableRender(bool param_1) {
-}
-
-/* 10020740-10020C89 00549	*/
-CParticleEmitter::CParticleEmitter(CParticleEmitter* param_1) {
-}
-
-/* 10020C90-100212EE 0065E	*/
-CParticleEmitter* CParticleEmitter::operator=(CParticleEmitter* param_1) {
-	return 0;
-}
-
-/* 100212F0-10021347 00057	*/
-CParticleEmitter* CParticleEmitter::scalar_destructor(uchar param_1) {
-	return 0;
-}
 
 /* 100687D0-10068850 00080	*/
 bool CParticleEmitter::TestDistance(float param_1) {
@@ -68,7 +8,8 @@ bool CParticleEmitter::TestDistance(float param_1) {
 }
 
 /* 1006EEE0-1006F587 006A7	*/
-CParticleEmitter::CParticleEmitter() {
+CParticleEmitter::CParticleEmitter(): unk_d88(D3DXVECTOR3(0,0,0), D3DXVECTOR3(0,0,0)){
+	
 }
 
 /* 1006F590-1006F6DB 0014B	*/
@@ -80,27 +21,27 @@ CParticleEmitter::~CParticleEmitter() {
 }
 
 /* 1006F880-1006FDCC 0054C	*/
-CParticleEvent* CParticleEmitter::EventFactory(uint param_1) {
+CParticleEvent* CParticleEmitter::EventFactory(std::string param_1) {
 	return 0;
 }
 
 /* 1006FDD0-10070CE7 00F17	*/
-bool CParticleEmitter::ProcessEventSequenceBlock(CParticleEventSequence* param_1, CParticleEmitterToken** param_2, CParticleEmitterToken** param_3) {
+bool CParticleEmitter::ProcessEventSequenceBlock(CParticleEventSequence& param_1, CParticleEmitterToken*& param_2, CParticleEmitterToken*& param_3) {
 	return 0;
 }
 
 /* 10070F10-10071320 00410	*/
-bool CParticleEmitter::ProcessParticleSystemBlock(CParticleEmitterToken** param_1, CParticleEmitterToken** param_2) {
+bool CParticleEmitter::ProcessParticleSystemBlock(CParticleEmitterToken*& param_1, CParticleEmitterToken*& param_2) {
 	return 0;
 }
 
 /* 10071320-10071595 00275	*/
-bool CParticleEmitter::Compile(char* param_1) {
+bool CParticleEmitter::Compile(char const* param_1) {
 	return 0;
 }
 
 /* 10071700-1007174F 0004F	*/
-long CParticleEmitter::RestoreDeviceObjects(IDirect3DDevice8* param_1) {
+HRESULT CParticleEmitter::RestoreDeviceObjects(IDirect3DDevice8* param_1) {
 	return 0;
 }
 
@@ -113,11 +54,11 @@ void CParticleEmitter::Update(float param_1, float param_2) {
 }
 
 /* 10071850-1007186D 0001D	*/
-void CParticleEmitter::SetDirection(uint param_1, uint param_2, uint param_3) {
+void CParticleEmitter::SetDirection(D3DXVECTOR3 param_1) {
 }
 
 /* 10071870-10071924 000B4	*/
-long CParticleEmitter::Render() {
+HRESULT CParticleEmitter::Render() {
 	return 0;
 }
 
@@ -168,16 +109,16 @@ void CParticleEmitter::Pause(bool param_1) {
 }
 
 /* 10071B80-10071B9D 0001D	*/
-void CParticleEmitter::SetPosition(uint param_1, uint param_2, uint param_3) {
+void CParticleEmitter::SetPosition(D3DXVECTOR3 param_1) {
 }
 
 /* 10071BA0-10071BC1 00021	*/
-uchar CParticleEmitter::GetPosition(uint* param_1) {
+D3DXVECTOR3 CParticleEmitter::GetPosition() {
 	return 0;
 }
 
 /* 10071BD0-10071DF8 00228	*/
-bool CParticleEmitter::LoadFileIntoString(char* param_1, std::string* param_2) {
+bool CParticleEmitter::LoadFileIntoString(char const* param_1, std::string& param_2) {
 	return 0;
 }
 
