@@ -235,6 +235,6 @@ void CParticleEventSequence::SetPosition(uint param_1, uint param_2, uint param_
 }
 
 /* 1006D7F0-1006E664 00E74	*/
-void CParticleEventSequence::Render() {
+void CParticleEventSequence::Render(IDirect3DVertexBuffer8* param_1, int param_2, D3DXMATRIX param_3) {
 }
 

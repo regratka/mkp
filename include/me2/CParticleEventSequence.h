@@ -8,7 +8,7 @@
 #include "CMinMax.h"
 #include "CParticle.h"
 
-class CParticleEventSequence {
+class CParticleEventSequence : public cMagUtility {
 public:
 	/* 1000FFA0 */ void SetLoops(int param_1);
 	/* 1000FFB0 */ void SetLoop(int param_1);
@@ -63,7 +63,7 @@ public:
 	/* 1006D270 */ void RunEvents(CParticle* param_1);
 	/* 1006D310 */ void Update(uint param_1, float param_2, float param_3, float param_4, float param_5, float param_6, float param_7, float param_8);
 	/* 1006D790 */ void SetPosition(uint param_1, uint param_2, uint param_3);
-	/* 1006D7F0 */ void Render();
+	/* 1006D7F0 */ void Render(IDirect3DVertexBuffer8* param_1, int param_2, D3DXMATRIX param_3);
 };
 
 #endif

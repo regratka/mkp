@@ -2403,7 +2403,7 @@
 ;FUN_1006d710;0x1006d710;0x2d;__thiscall;;uchar;void*;float*;float
 ;FUN_1006d740;0x1006d740;0x50;__cdecl;;uchar;float*;float;float;float;float;float;float
 ?SetPosition@CParticleEventSequence@@QAEXUD3DXVECTOR3@@@Z;CParticleEventSequence::SetPosition;0x1006d790;0x57;__thiscall;;void;CParticleEventSequence*;uint;uint;uint
-?Render@CParticleEventSequence@@QAEXPAUIDirect3DVertexBuffer8@@HUD3DXMATRIX@@@Z;CParticleEventSequence::Render;0x1006d7f0;0xe74;__thiscall;;void;CParticleEventSequence*
+?Render@CParticleEventSequence@@QAEXPAUIDirect3DVertexBuffer8@@HUD3DXMATRIX@@@Z;CParticleEventSequence::Render;0x1006d7f0;0xe74;__thiscall;;void;CParticleEventSequence*;IDirect3DVertexBuffer8*;int;D3DXMATRIX;
 ;FUN_1006e670;0x1006e670;0x324;__fastcall;;int;int
 ;FUN_1006e9a0;0x1006e9a0;0x1e;__thiscall;;uint*;void*;uchar
 ;CRecyclingArrayDyn<CParticle>::destructor;0x1006e9c0;0x8d;__thiscall;;uchar;CRecyclingArrayDyn<CParticle>*;uint*

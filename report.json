@@ -1,13 +1,13 @@
 {
   "measures": {
-    "fuzzy_match_percent": 31.996262,
+    "fuzzy_match_percent": 32.44923,
     "total_code": "766585",
-    "matched_code": "166327",
-    "matched_code_percent": 21.697136,
+    "matched_code": "169688",
+    "matched_code_percent": 22.135574,
     "matched_data_percent": 100.0,
     "total_functions": 3564,
-    "matched_functions": 1435,
-    "matched_functions_percent": 40.26375,
+    "matched_functions": 1463,
+    "matched_functions_percent": 41.04938,
     "complete_code": "73736",
     "complete_code_percent": 9.618764,
     "complete_data_percent": 100.0,
@@ -4362,14 +4362,14 @@
     {
       "name": "me2/CParticleEmitter",
       "measures": {
-        "fuzzy_match_percent": 22.103146,
+        "fuzzy_match_percent": 43.480724,
         "total_code": "16043",
-        "matched_code": "87",
-        "matched_code_percent": 0.5422926,
+        "matched_code": "3448",
+        "matched_code_percent": 21.492239,
         "matched_data_percent": 100.0,
         "total_functions": 43,
-        "matched_functions": 1,
-        "matched_functions_percent": 2.3255813,
+        "matched_functions": 29,
+        "matched_functions_percent": 67.441864,
         "complete_data_percent": 100.0,
         "total_units": 1
       },
@@ -4377,7 +4377,7 @@
         {
           "name": ".text",
           "size": "16043",
-          "fuzzy_match_percent": 22.103146,
+          "fuzzy_match_percent": 43.480724,
           "metadata": {}
         }
       ],
@@ -4385,7 +4385,7 @@
         {
           "name": "?Pause@CParticleEmitter@@UAEXXZ",
           "size": "8",
-          "fuzzy_match_percent": 50.0,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: virtual void __thiscall CParticleEmitter::Pause(void)"
           },
@@ -4394,7 +4394,7 @@
         {
           "name": "?Stop@CParticleEmitter@@UAEXXZ",
           "size": "91",
-          "fuzzy_match_percent": 2.857143,
+          "fuzzy_match_percent": 2.2857144,
           "metadata": {
             "demangled_name": "public: virtual void __thiscall CParticleEmitter::Stop(void)"
           },
@@ -4403,7 +4403,7 @@
         {
           "name": "?IsRunning@CParticleEmitter@@UAE_NXZ",
           "size": "7",
-          "fuzzy_match_percent": 70.0,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: virtual bool __thiscall CParticleEmitter::IsRunning(void)"
           },
@@ -4421,6 +4421,7 @@
         {
           "name": "?GetPosRange@CParticleEmitter@@QBE?AV?$CMinMax@UD3DXVECTOR3@@@@XZ",
           "size": "36",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: class CMinMax<struct D3DXVECTOR3> __thiscall CParticleEmitter::GetPosRange(void) const"
           },
@@ -4429,7 +4430,7 @@
         {
           "name": "?SetPosRange@CParticleEmitter@@QAEXABV?$CMinMax@UD3DXVECTOR3@@@@@Z",
           "size": "24",
-          "fuzzy_match_percent": 11.111111,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEmitter::SetPosRange(class CMinMax<struct D3DXVECTOR3> const &)"
           },
@@ -4438,7 +4439,7 @@
         {
           "name": "?GetVBSize@CParticleEmitter@@QBEHXZ",
           "size": "7",
-          "fuzzy_match_percent": 70.0,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: int __thiscall CParticleEmitter::GetVBSize(void) const"
           },
@@ -4447,7 +4448,7 @@
         {
           "name": "?SetVBSize@CParticleEmitter@@QAEXH@Z",
           "size": "13",
-          "fuzzy_match_percent": 33.333332,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEmitter::SetVBSize(int)"
           },
@@ -4456,7 +4457,7 @@
         {
           "name": "?Reset@CParticleEmitter@@QAEXXZ",
           "size": "41",
-          "fuzzy_match_percent": 6.6666665,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEmitter::Reset(void)"
           },
@@ -4474,7 +4475,7 @@
         {
           "name": "?EnableRender@CParticleEmitter@@QAEX_N@Z",
           "size": "13",
-          "fuzzy_match_percent": 33.333332,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEmitter::EnableRender(bool)"
           },
@@ -4483,7 +4484,7 @@
         {
           "name": "??0CParticleEmitter@@QAE@ABV0@@Z",
           "size": "1353",
-          "fuzzy_match_percent": 87.37072,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: __thiscall CParticleEmitter::CParticleEmitter(class CParticleEmitter const &)"
           },
@@ -4492,7 +4493,7 @@
         {
           "name": "??4CParticleEmitter@@QAEAAV0@ABV0@@Z",
           "size": "1630",
-          "fuzzy_match_percent": 90.67506,
+          "fuzzy_match_percent": 94.855835,
           "metadata": {
             "demangled_name": "public: class CParticleEmitter & __thiscall CParticleEmitter::operator=(class CParticleEmitter const &)"
           },
@@ -4510,7 +4511,7 @@
         {
           "name": "?TestDistance@CParticleEmitter@@QAE_NM@Z",
           "size": "128",
-          "fuzzy_match_percent": 4.255319,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: bool __thiscall CParticleEmitter::TestDistance(float)"
           },
@@ -4519,7 +4520,7 @@
         {
           "name": "??0CParticleEmitter@@QAE@XZ",
           "size": "1703",
-          "fuzzy_match_percent": 14.701449,
+          "fuzzy_match_percent": 94.64928,
           "metadata": {
             "demangled_name": "public: __thiscall CParticleEmitter::CParticleEmitter(void)"
           },
@@ -4528,7 +4529,7 @@
         {
           "name": "?Init@CParticleEmitter@@UAEXXZ",
           "size": "331",
-          "fuzzy_match_percent": 1.0204082,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: virtual void __thiscall CParticleEmitter::Init(void)"
           },
@@ -4537,7 +4538,7 @@
         {
           "name": "??1CParticleEmitter@@UAE@XZ",
           "size": "409",
-          "fuzzy_match_percent": 82.31092,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: virtual __thiscall CParticleEmitter::~CParticleEmitter(void)"
           },
@@ -4546,7 +4547,7 @@
         {
           "name": "?EventFactory@CParticleEmitter@@SAPAVCParticleEvent@@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
           "size": "1356",
-          "fuzzy_match_percent": 3.9260273,
+          "fuzzy_match_percent": 23.276712,
           "metadata": {
             "demangled_name": "public: static class CParticleEvent * __cdecl CParticleEmitter::EventFactory(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char> >)"
           },
@@ -4582,7 +4583,7 @@
         {
           "name": "?RestoreDeviceObjects@CParticleEmitter@@UAEJPAUIDirect3DDevice8@@@Z",
           "size": "79",
-          "fuzzy_match_percent": 6.6666665,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: virtual long __thiscall CParticleEmitter::RestoreDeviceObjects(struct IDirect3DDevice8*)"
           },
@@ -4600,7 +4601,7 @@
         {
           "name": "?Update@CParticleEmitter@@UAEXMM@Z",
           "size": "169",
-          "fuzzy_match_percent": 1.6949153,
+          "fuzzy_match_percent": 4.0508475,
           "metadata": {
             "demangled_name": "public: virtual void __thiscall CParticleEmitter::Update(float, float)"
           },
@@ -4609,7 +4610,7 @@
         {
           "name": "?SetDirection@CParticleEmitter@@QAEXUD3DXVECTOR3@@@Z",
           "size": "29",
-          "fuzzy_match_percent": 12.5,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEmitter::SetDirection(struct D3DXVECTOR3)"
           },
@@ -4618,7 +4619,7 @@
         {
           "name": "?Render@CParticleEmitter@@UAEJXZ",
           "size": "180",
-          "fuzzy_match_percent": 3.220339,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: virtual long __thiscall CParticleEmitter::Render(void)"
           },
@@ -4627,7 +4628,7 @@
         {
           "name": "?Restore@CParticleEmitter@@QAEXXZ",
           "size": "41",
-          "fuzzy_match_percent": 6.6666665,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEmitter::Restore(void)"
           },
@@ -4636,7 +4637,7 @@
         {
           "name": "?OnUpdate_@CParticleEmitter@@UAEXXZ",
           "size": "108",
-          "fuzzy_match_percent": 3.030303,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: virtual void __thiscall CParticleEmitter::OnUpdate_(void)"
           },
@@ -4645,7 +4646,7 @@
         {
           "name": "?EnableZBuffeWrite@CParticleEmitter@@QAEX_N@Z",
           "size": "13",
-          "fuzzy_match_percent": 33.333332,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEmitter::EnableZBuffeWrite(bool)"
           },
@@ -4654,7 +4655,7 @@
         {
           "name": "?EnableZBuffeWrite@CParticleEmitter@@QAE_NXZ",
           "size": "7",
-          "fuzzy_match_percent": 70.0,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: bool __thiscall CParticleEmitter::EnableZBuffeWrite(void)"
           },
@@ -4663,7 +4664,7 @@
         {
           "name": "?OnRender@CParticleEmitter@@UAEXXZ",
           "size": "175",
-          "fuzzy_match_percent": 1.7857143,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: virtual void __thiscall CParticleEmitter::OnRender(void)"
           },
@@ -4672,7 +4673,7 @@
         {
           "name": "?Hide@CParticleEmitter@@QAEXXZ",
           "size": "21",
-          "fuzzy_match_percent": 12.5,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEmitter::Hide(void)"
           },
@@ -4681,7 +4682,7 @@
         {
           "name": "?Show@CParticleEmitter@@QAEXXZ",
           "size": "32",
-          "fuzzy_match_percent": 8.333333,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEmitter::Show(void)"
           },
@@ -4690,7 +4691,7 @@
         {
           "name": "?Start@CParticleEmitter@@UAEXXZ",
           "size": "32",
-          "fuzzy_match_percent": 8.333333,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: virtual void __thiscall CParticleEmitter::Start(void)"
           },
@@ -4708,7 +4709,7 @@
         {
           "name": "?GetLoop@CParticleEmitter@@QAEHXZ",
           "size": "7",
-          "fuzzy_match_percent": 70.0,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: int __thiscall CParticleEmitter::GetLoop(void)"
           },
@@ -4717,7 +4718,7 @@
         {
           "name": "?Pause@CParticleEmitter@@QAEX_N@Z",
           "size": "38",
-          "fuzzy_match_percent": 8.333333,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEmitter::Pause(bool)"
           },
@@ -4726,7 +4727,7 @@
         {
           "name": "?SetPosition@CParticleEmitter@@QAEXUD3DXVECTOR3@@@Z",
           "size": "29",
-          "fuzzy_match_percent": 12.5,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEmitter::SetPosition(struct D3DXVECTOR3)"
           },
@@ -4735,7 +4736,7 @@
         {
           "name": "?GetPosition@CParticleEmitter@@UAE?AUD3DXVECTOR3@@XZ",
           "size": "33",
-          "fuzzy_match_percent": 47.75,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: virtual struct D3DXVECTOR3 __thiscall CParticleEmitter::GetPosition(void)"
           },
@@ -4753,7 +4754,7 @@
         {
           "name": "?InitAnimFrames@CParticleEmitter@@QAEXPAD@Z",
           "size": "167",
-          "fuzzy_match_percent": 1.7857143,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEmitter::InitAnimFrames(char *)"
           },
@@ -5323,7 +5324,7 @@
     {
       "name": "me2/CParticleEventSequence",
       "measures": {
-        "fuzzy_match_percent": 0.87546223,
+        "fuzzy_match_percent": 1.0935171,
         "total_code": "11523",
         "matched_data_percent": 100.0,
         "total_functions": 54,
@@ -5334,7 +5335,7 @@
         {
           "name": ".text",
           "size": "11523",
-          "fuzzy_match_percent": 0.87546223,
+          "fuzzy_match_percent": 1.0935171,
           "metadata": {}
         }
       ],
@@ -5676,7 +5677,7 @@
         {
           "name": "??0CParticleEventSequence@@QAE@XZ",
           "size": "476",
-          "fuzzy_match_percent": 1.1111112,
+          "fuzzy_match_percent": 4.873016,
           "metadata": {
             "demangled_name": "public: __thiscall CParticleEventSequence::CParticleEventSequence(void)"
           },
@@ -5685,6 +5686,7 @@
         {
           "name": "??1CParticleEventSequence@@UAE@XZ",
           "size": "235",
+          "fuzzy_match_percent": 1.2307693,
           "metadata": {
             "demangled_name": "public: virtual __thiscall CParticleEventSequence::~CParticleEventSequence(void)"
           },
@@ -5787,6 +5789,7 @@
         {
           "name": "?Render@CParticleEventSequence@@QAEXPAUIDirect3DVertexBuffer8@@HUD3DXMATRIX@@@Z",
           "size": "3700",
+          "fuzzy_match_percent": 0.116959065,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEventSequence::Render(struct IDirect3DVertexBuffer8*, int, struct D3DXMATRIX)"
           },
@@ -6312,7 +6315,7 @@
     {
       "name": "me2/CParticleEvent_Size",
       "measures": {
-        "fuzzy_match_percent": 0.56031376,
+        "fuzzy_match_percent": 2.4013448,
         "total_code": "961",
         "matched_data_percent": 100.0,
         "total_functions": 6,
@@ -6323,7 +6326,7 @@
         {
           "name": ".text",
           "size": "961",
-          "fuzzy_match_percent": 0.56031376,
+          "fuzzy_match_percent": 2.4013448,
           "metadata": {}
         }
       ],
@@ -6331,7 +6334,7 @@
         {
           "name": "??0CParticleEvent_Size@@QAE@XZ",
           "size": "50",
-          "fuzzy_match_percent": 10.769231,
+          "fuzzy_match_percent": 46.153847,
           "metadata": {
             "demangled_name": "public: __thiscall CParticleEvent_Size::CParticleEvent_Size(void)"
           },
@@ -34950,14 +34953,14 @@
       "id": "Engine",
       "name": "Engine",
       "measures": {
-        "fuzzy_match_percent": 36.56663,
+        "fuzzy_match_percent": 37.20107,
         "total_code": "547317",
-        "matched_code": "123578",
-        "matched_code_percent": 22.57887,
+        "matched_code": "126939",
+        "matched_code_percent": 23.192957,
         "matched_data_percent": 100.0,
         "total_functions": 2407,
-        "matched_functions": 1052,
-        "matched_functions_percent": 43.705856,
+        "matched_functions": 1080,
+        "matched_functions_percent": 44.86913,
         "complete_code": "34020",
         "complete_code_percent": 6.215776,
         "complete_data_percent": 100.0,

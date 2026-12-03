@@ -14,21 +14,44 @@
 class DLLEXPORT CParticleEmitter : public CParticleEmitterTokenizer {
 private:
 	enum TIMER_COMMAND {
-		
+		VAL_1 = 1,
+		VAL_2 = 2,
+		VAL_3 = 3,
+		VAL_4 = 4,
+		VAL_5 = 5,
+		VAL_6 = 6
+
 	};
 
 public:
+	/* 100687D0 */ bool TestDistance(float param_1);
+	/* 1006EEE0 */ CParticleEmitter();
+	/* 1006F6E0 */ ~CParticleEmitter();
+	/* 1006F880 */ static CParticleEvent* EventFactory(std::string param_1);
+	/* 1006FDD0 */ bool ProcessEventSequenceBlock(CParticleEventSequence& param_1, CParticleEmitterToken*& param_2, CParticleEmitterToken*& param_3);
+	/* 10070F10 */ bool ProcessParticleSystemBlock(CParticleEmitterToken*& param_1, CParticleEmitterToken*& param_2);
+	/* 100717A0 */ virtual void Update(float param_1, float param_2); /* 0x140 vtable*/
+	/* 10071850 */ void SetDirection(D3DXVECTOR3 param_1);
+	/* 10071870 */ virtual HRESULT Render(); /* 0x144 vtable*/
+	/* 10071700 */ virtual HRESULT RestoreDeviceObjects(IDirect3DDevice8* param_1); /* 0x148 vtable*/
+	/* 10071750 */ virtual void InvalidateDeviceObjects(); /* 0x14c vtable*/
+	/* 10071320 */ virtual bool Compile(char const* param_1); /* 0x150 vtable*/
+	/* 1006F590 */ virtual void Init(); /* 0x154 vtable*/
+	/* 10071AE0 */ virtual void Start(); /* 0x158 vtable*/
+
 	/* 10020570-10020578 00008	*/
-	virtual void Pause() {
+	virtual void Pause() { /* 0x15c vtable*/
+		unk_dd0 = false;
 	}
 
-	/* 10020580-100205DB 0005B	*/
-	virtual void Stop() {
+	/* 10020580-100205DB 0005B	*/ 
+	virtual void Stop() {  /* 0x160 vtable*/
+		Pause();
 	}
 
 	/* 100205E0-100205E7 00007	*/
-	virtual bool IsRunning() {
-		return 0;
+	virtual bool IsRunning() { /* 0x164 vtable*/
+		return unk_dd0;
 	}
 
 	/* 100205F0-10020643 00053	*/
@@ -37,24 +60,29 @@ public:
 
 	/* 10020650-10020674 00024	*/
 	CMinMax<D3DXVECTOR3> GetPosRange() const {
-		return CMinMax<D3DXVECTOR3>(0,0);
+		return unk_d88;
 	}
 
 	/* 10020680-10020698 00018	*/
 	void SetPosRange(CMinMax<D3DXVECTOR3> const& param_1) {
+		unk_d88 = param_1;
 	}
 
 	/* 100206A0-100206A7 00007	*/
 	int GetVBSize() const {
-		return 0;
+		return vbSize;
 	}
 
 	/* 100206B0-100206BD 0000D	*/
 	void SetVBSize(int param_1) {
+		vbSize = param_1;
 	}
 
 	/* 100206C0-100206E9 00029	*/
 	void Reset() {
+		for (std::vector<CParticleEventSequence*>::iterator it = unk_dbc.begin(); it != unk_dbc.end(); it++) {
+			(*it)->Reset();
+		}
 	}
 
 	/* 100206F0-10020721 00031	*/
@@ -64,21 +92,9 @@ public:
 
 	/* 10020730-1002073D 0000D	*/
 	void EnableRender(bool param_1) {
+		isRenderEnabled = param_1;
 	}
 
-	/* 100687D0 */ bool TestDistance(float param_1);
-	/* 1006EEE0 */ CParticleEmitter();
-	/* 1006F590 */ virtual void Init();
-	/* 1006F6E0 */ ~CParticleEmitter();
-	/* 1006F880 */ static CParticleEvent* EventFactory(std::string param_1);
-	/* 1006FDD0 */ bool ProcessEventSequenceBlock(CParticleEventSequence& param_1, CParticleEmitterToken*& param_2, CParticleEmitterToken*& param_3);
-	/* 10070F10 */ bool ProcessParticleSystemBlock(CParticleEmitterToken*& param_1, CParticleEmitterToken*& param_2);
-	/* 10071320 */ virtual bool Compile(char const* param_1);
-	/* 10071700 */ virtual HRESULT RestoreDeviceObjects(IDirect3DDevice8* param_1);
-	/* 10071750 */ virtual void InvalidateDeviceObjects();
-	/* 100717A0 */ virtual void Update(float param_1, float param_2);
-	/* 10071850 */ void SetDirection(D3DXVECTOR3 param_1);
-	/* 10071870 */ virtual HRESULT Render();
 	/* 10071930 */ void Restore();
 	/* 10071960 */ void OnUpdate_();
 	/* 100719D0 */ void EnableZBuffeWrite(bool param_1);
@@ -86,7 +102,7 @@ public:
 	/* 100719F0 */ void OnRender();
 	/* 10071AA0 */ void Hide();
 	/* 10071AC0 */ void Show();
-	/* 10071AE0 */ virtual void Start();
+
 	/* 10071B00 */ void SetLoop(int param_1);
 	/* 10071B40 */ int GetLoop();
 	/* 10071B50 */ void Pause(bool param_1);
@@ -107,15 +123,18 @@ private:
 	/* 0xdcc */ int unk_dcc;
 	/* 0xdd0 */ bool unk_dd0;
 	/* 0xdd1 */ bool isRenderEnabled;
+	/* 0xdd4 */ int vbSize;
 	/* 0xdd8 */ IDirect3DDevice8* device;
-	/* 0xddc */ void* unk_ddc;
+	/* 0xddc */ IDirect3DVertexBuffer8* unk_ddc;
 	/* 0xde0 */ D3DXMATRIX unk_de0;
 	/* 0xe20 */ D3DXMATRIX unk_e20;
 	/* 0xe60 */ D3DXVECTOR3 unk_e60;
 	/* 0xe6c */ D3DXVECTOR3 unk_e6c;
 	/* 0xe78 */ D3DXVECTOR3 unk_e78;
 	/* 0xe84 */ D3DXVECTOR3 unk_e84;
-	/* 0xe90 */ D3DXVECTOR3 unk_e90;
+	/* 0xe90 */ int unk_e90;
+	/* 0xe94 */ int unk_e94;
+	/* 0xe98 */ int unk_e98;
 	/* 0xe9c */ D3DXMATRIX unk_e9c;
 	/* 0xedc */ D3DXMATRIX unk_edc;
 	/* 0xf1c */ D3DXMATRIX unk_f1c;

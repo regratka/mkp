@@ -5,8 +5,9 @@
 
 #include "CParticleEmitterToken.h"
 #include "CParticle.h"
+#include "CParticleEvent.h"
 
-class CParticleEvent_Size {
+class CParticleEvent_Size : public CParticleEvent {
 public:
 	/* 1001D8C0 */ CParticleEvent_Size();
 	/* 1001D900 */ CParticleEvent_Size(CParticleEvent_Size* param_1);
