@@ -10,6 +10,7 @@ cMagSun
 cMagTime
 CParticle
 CParticleEmitterToken
+CParticleEvent
 CRay
 MagRelayMachine
 pgVec2

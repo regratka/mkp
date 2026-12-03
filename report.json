@@ -8,11 +8,11 @@
     "total_functions": 3564,
     "matched_functions": 1480,
     "matched_functions_percent": 41.526375,
-    "complete_code": "73736",
-    "complete_code_percent": 9.618764,
+    "complete_code": "74971",
+    "complete_code_percent": 9.779867,
     "complete_data_percent": 100.0,
     "total_units": 216,
-    "complete_units": 50
+    "complete_units": 51
   },
   "units": [
     {
@@ -5175,8 +5175,11 @@
         "total_functions": 16,
         "matched_functions": 16,
         "matched_functions_percent": 100.0,
+        "complete_code": "1235",
+        "complete_code_percent": 100.0,
         "complete_data_percent": 100.0,
-        "total_units": 1
+        "total_units": 1,
+        "complete_units": 1
       },
       "sections": [
         {
@@ -5333,6 +5336,7 @@
         }
       ],
       "metadata": {
+        "complete": true,
         "progress_categories": [
           "Engine"
         ]
@@ -34983,11 +34987,11 @@
         "total_functions": 2407,
         "matched_functions": 1097,
         "matched_functions_percent": 45.575405,
-        "complete_code": "34020",
-        "complete_code_percent": 6.215776,
+        "complete_code": "35255",
+        "complete_code_percent": 6.4414225,
         "complete_data_percent": 100.0,
         "total_units": 118,
-        "complete_units": 15
+        "complete_units": 16
       }
     },
     {
