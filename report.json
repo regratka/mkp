@@ -1,13 +1,13 @@
 {
   "measures": {
-    "fuzzy_match_percent": 32.44923,
+    "fuzzy_match_percent": 32.622597,
     "total_code": "766585",
-    "matched_code": "169688",
-    "matched_code_percent": 22.135574,
+    "matched_code": "171014",
+    "matched_code_percent": 22.30855,
     "matched_data_percent": 100.0,
     "total_functions": 3564,
-    "matched_functions": 1463,
-    "matched_functions_percent": 41.04938,
+    "matched_functions": 1480,
+    "matched_functions_percent": 41.526375,
     "complete_code": "73736",
     "complete_code_percent": 9.618764,
     "complete_data_percent": 100.0,
@@ -5167,10 +5167,14 @@
     {
       "name": "me2/CParticleEvent",
       "measures": {
-        "fuzzy_match_percent": 1.0933627,
+        "fuzzy_match_percent": 100.0,
         "total_code": "1235",
+        "matched_code": "1235",
+        "matched_code_percent": 100.0,
         "matched_data_percent": 100.0,
         "total_functions": 16,
+        "matched_functions": 16,
+        "matched_functions_percent": 100.0,
         "complete_data_percent": 100.0,
         "total_units": 1
       },
@@ -5178,7 +5182,7 @@
         {
           "name": ".text",
           "size": "1235",
-          "fuzzy_match_percent": 1.0933627,
+          "fuzzy_match_percent": 100.0,
           "metadata": {}
         }
       ],
@@ -5186,6 +5190,7 @@
         {
           "name": "?InvalidateDeviceObjects@CParticleEvent@@UAEXXZ",
           "size": "1",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: virtual void __thiscall CParticleEvent::InvalidateDeviceObjects(void)"
           },
@@ -5194,6 +5199,7 @@
         {
           "name": "?RestoreDeviceObjects@CParticleEvent@@UAEXPAUIDirect3DDevice8@@@Z",
           "size": "3",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: virtual void __thiscall CParticleEvent::RestoreDeviceObjects(struct IDirect3DDevice8*)"
           },
@@ -5202,7 +5208,7 @@
         {
           "name": "??0CParticleEvent@@QAE@XZ",
           "size": "38",
-          "fuzzy_match_percent": 12.727273,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: __thiscall CParticleEvent::CParticleEvent(void)"
           },
@@ -5211,6 +5217,7 @@
         {
           "name": "??1CParticleEvent@@UAE@XZ",
           "size": "91",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: virtual __thiscall CParticleEvent::~CParticleEvent(void)"
           },
@@ -5219,6 +5226,7 @@
         {
           "name": "?GetTimeRange@CParticleEvent@@QBE?AV?$CMinMax@M@@XZ",
           "size": "34",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: class CMinMax<float> __thiscall CParticleEvent::GetTimeRange(void) const"
           },
@@ -5227,6 +5235,7 @@
         {
           "name": "?SetTimeRange@CParticleEvent@@QAEXV?$CMinMax@M@@@Z",
           "size": "23",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEvent::SetTimeRange(class CMinMax<float>)"
           },
@@ -5235,6 +5244,7 @@
         {
           "name": "?GetActualTime@CParticleEvent@@QBEMXZ",
           "size": "7",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: float __thiscall CParticleEvent::GetActualTime(void) const"
           },
@@ -5243,7 +5253,7 @@
         {
           "name": "?SetActualTime@CParticleEvent@@QAEXM@Z",
           "size": "13",
-          "fuzzy_match_percent": 33.333332,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEvent::SetActualTime(float)"
           },
@@ -5252,6 +5262,7 @@
         {
           "name": "?IsFade@CParticleEvent@@QBE_NXZ",
           "size": "7",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: bool __thiscall CParticleEvent::IsFade(void) const"
           },
@@ -5260,7 +5271,7 @@
         {
           "name": "?SetFade@CParticleEvent@@QAEX_N@Z",
           "size": "13",
-          "fuzzy_match_percent": 33.333332,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEvent::SetFade(bool)"
           },
@@ -5269,6 +5280,7 @@
         {
           "name": "??0CParticleEvent@@QAE@ABV0@@Z",
           "size": "279",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: __thiscall CParticleEvent::CParticleEvent(class CParticleEvent const &)"
           },
@@ -5277,6 +5289,7 @@
         {
           "name": "??4CParticleEvent@@QAEAAV0@ABV0@@Z",
           "size": "261",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: class CParticleEvent & __thiscall CParticleEvent::operator=(class CParticleEvent const &)"
           },
@@ -5285,6 +5298,7 @@
         {
           "name": "??_ECParticleEvent@@UAEPAXI@Z",
           "size": "87",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: virtual void * __thiscall CParticleEvent::`vector deleting destructor'(unsigned int)"
           },
@@ -5293,6 +5307,7 @@
         {
           "name": "?ProcessPropEqualsValue@CParticleEvent@@SAXAAV?$CMinMax@M@@AAPAVCParticleEmitterToken@@1@Z",
           "size": "126",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: static void __cdecl CParticleEvent::ProcessPropEqualsValue(class CMinMax<float> &, class CParticleEmitterToken *&, class CParticleEmitterToken *&)"
           },
@@ -5301,6 +5316,7 @@
         {
           "name": "?ProcessPropEqualsValue@CParticleEvent@@SAXAAV?$CMinMax@UD3DXVECTOR3@@@@AAPAVCParticleEmitterToken@@1@Z",
           "size": "126",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: static void __cdecl CParticleEvent::ProcessPropEqualsValue(class CMinMax<struct D3DXVECTOR3> &, class CParticleEmitterToken *&, class CParticleEmitterToken *&)"
           },
@@ -5309,6 +5325,7 @@
         {
           "name": "?ProcessPropEqualsValue@CParticleEvent@@SAXAAV?$CMinMax@UD3DXCOLOR@@@@AAPAVCParticleEmitterToken@@1@Z",
           "size": "126",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: static void __cdecl CParticleEvent::ProcessPropEqualsValue(class CMinMax<struct D3DXCOLOR> &, class CParticleEmitterToken *&, class CParticleEmitterToken *&)"
           },
@@ -6315,10 +6332,14 @@
     {
       "name": "me2/CParticleEvent_Size",
       "measures": {
-        "fuzzy_match_percent": 2.4013448,
+        "fuzzy_match_percent": 13.587609,
         "total_code": "961",
+        "matched_code": "91",
+        "matched_code_percent": 9.469303,
         "matched_data_percent": 100.0,
         "total_functions": 6,
+        "matched_functions": 1,
+        "matched_functions_percent": 16.666668,
         "complete_data_percent": 100.0,
         "total_units": 1
       },
@@ -6326,7 +6347,7 @@
         {
           "name": ".text",
           "size": "961",
-          "fuzzy_match_percent": 2.4013448,
+          "fuzzy_match_percent": 13.587609,
           "metadata": {}
         }
       ],
@@ -6334,7 +6355,7 @@
         {
           "name": "??0CParticleEvent_Size@@QAE@XZ",
           "size": "50",
-          "fuzzy_match_percent": 46.153847,
+          "fuzzy_match_percent": 79.15385,
           "metadata": {
             "demangled_name": "public: __thiscall CParticleEvent_Size::CParticleEvent_Size(void)"
           },
@@ -6351,6 +6372,7 @@
         {
           "name": "??1CParticleEvent_Size@@UAE@XZ",
           "size": "91",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: virtual __thiscall CParticleEvent_Size::~CParticleEvent_Size(void)"
           },
@@ -34953,14 +34975,14 @@
       "id": "Engine",
       "name": "Engine",
       "measures": {
-        "fuzzy_match_percent": 37.20107,
+        "fuzzy_match_percent": 37.44389,
         "total_code": "547317",
-        "matched_code": "126939",
-        "matched_code_percent": 23.192957,
+        "matched_code": "128265",
+        "matched_code_percent": 23.43523,
         "matched_data_percent": 100.0,
         "total_functions": 2407,
-        "matched_functions": 1080,
-        "matched_functions_percent": 44.86913,
+        "matched_functions": 1097,
+        "matched_functions_percent": 45.575405,
         "complete_code": "34020",
         "complete_code_percent": 6.215776,
         "complete_data_percent": 100.0,

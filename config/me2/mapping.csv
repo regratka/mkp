@@ -435,7 +435,7 @@
 ;std_ios_base::FUN100129e0;0x100129e0;0x28;__thiscall;;uint;int*
 ;std_ios_base::FUN10012b50;0x10012b50;0x14;__thiscall;;void*;void*;void*
 ;std_ios_base::FUN10012b70;0x10012b70;0x14;__thiscall;;void*;void*;void*
-?RestoreDeviceObjects@CParticleEvent@@UAEXPAUIDirect3DDevice8@@@Z;CParticleEvent::RestoreDeviceObjects;0x10012ba0;0x3;__thiscall;;void;CParticleEvent*;uchar
+?RestoreDeviceObjects@CParticleEvent@@UAEXPAUIDirect3DDevice8@@@Z;CParticleEvent::RestoreDeviceObjects;0x10012ba0;0x3;__thiscall;;void;CParticleEvent*;IDirect3DDevice8*
 ;vector::vector_copy_c;0x10012bb0;0x81;__thiscall;;uchar*;void*;uchar*
 ;vector::FUN10012c40;0x10012c40;0x262;__thiscall;;int;void*;int
 ;FUN_10012eb0;0x10012eb0;0xb;__stdcall;;uchar
@@ -633,8 +633,8 @@
 ??_ECParticleEmitterTokenizer@@UAEPAXI@Z;CParticleEmitterTokenizer::scalar_destructor;0x1001d460;0x57;__thiscall;;CParticleEmitterTokenizer*;CParticleEmitterTokenizer*;uchar
 ??0CParticleEvent@@QAE@XZ;CParticleEvent::CParticleEvent;0x1001d4c0;0x26;__thiscall;;uchar;CParticleEvent*
 ??1CParticleEvent@@UAE@XZ;CParticleEvent::~CParticleEvent;0x1001d4f0;0x5b;__thiscall;;void;CParticleEvent*
-?GetTimeRange@CParticleEvent@@QBE?AV?$CMinMax@M@@XZ;CParticleEvent::GetTimeRange;0x1001d550;0x22;__thiscall;;CMinMax<float>*;CParticleEvent*
-?SetTimeRange@CParticleEvent@@QAEXV?$CMinMax@M@@@Z;CParticleEvent::SetTimeRange;0x1001d580;0x17;__thiscall;;void;CParticleEvent*;uint;uint
+?GetTimeRange@CParticleEvent@@QBE?AV?$CMinMax@M@@XZ;CParticleEvent::GetTimeRange;0x1001d550;0x22;__thiscall;;CMinMax<float>;CParticleEvent*
+?SetTimeRange@CParticleEvent@@QAEXV?$CMinMax@M@@@Z;CParticleEvent::SetTimeRange;0x1001d580;0x17;__thiscall;;void;CParticleEvent*;CMinMax<float>
 ?GetActualTime@CParticleEvent@@QBEMXZ;CParticleEvent::GetActualTime;0x1001d5a0;0x7;__thiscall;;float;CParticleEvent*
 ?SetActualTime@CParticleEvent@@QAEXM@Z;CParticleEvent::SetActualTime;0x1001d5b0;0xd;__thiscall;;void;CParticleEvent*;float
 ?IsFade@CParticleEvent@@QBE_NXZ;CParticleEvent::IsFade;0x1001d5c0;0x7;__thiscall;;bool;CParticleEvent*
@@ -2354,9 +2354,9 @@
 ;FUN_1006af50;0x1006af50;0xc;__stdcall;;uchar
 ;FUN_1006af80;0x1006af80;0xa;__stdcall;;uchar
 ;FUN_1006af90;0x1006af90;0xc;__stdcall;;uchar
-?ProcessPropEqualsValue@CParticleEvent@@SAXAAV?$CMinMax@M@@AAPAVCParticleEmitterToken@@1@Z;CParticleEvent::ProcessPropEqualsValue;0x1006afb0;0x7e;__cdecl;;void;CMinMax<float>*;CParticleEmitterToken**;CParticleEmitterToken**
-?ProcessPropEqualsValue@CParticleEvent@@SAXAAV?$CMinMax@UD3DXVECTOR3@@@@AAPAVCParticleEmitterToken@@1@Z;CParticleEvent::ProcessPropEqualsValue;0x1006b030;0x7e;__cdecl;;void;CMinMax<struct_D3DXVECTOR3>*;CParticleEmitterToken**;CParticleEmitterToken**
-?ProcessPropEqualsValue@CParticleEvent@@SAXAAV?$CMinMax@UD3DXCOLOR@@@@AAPAVCParticleEmitterToken@@1@Z;CParticleEvent::ProcessPropEqualsValue;0x1006b0b0;0x7e;__cdecl;;void;CMinMax<struct_D3DXCOLOR>*;CParticleEmitterToken**;CParticleEmitterToken**
+?ProcessPropEqualsValue@CParticleEvent@@SAXAAV?$CMinMax@M@@AAPAVCParticleEmitterToken@@1@Z;CParticleEvent::ProcessPropEqualsValue;0x1006afb0;0x7e;__cdecl;;void;CMinMax<float>&;CParticleEmitterToken*&;CParticleEmitterToken*&
+?ProcessPropEqualsValue@CParticleEvent@@SAXAAV?$CMinMax@UD3DXVECTOR3@@@@AAPAVCParticleEmitterToken@@1@Z;CParticleEvent::ProcessPropEqualsValue;0x1006b030;0x7e;__cdecl;;void;CMinMax<struct_D3DXVECTOR3>&;CParticleEmitterToken*&;CParticleEmitterToken*&
+?ProcessPropEqualsValue@CParticleEvent@@SAXAAV?$CMinMax@UD3DXCOLOR@@@@AAPAVCParticleEmitterToken@@1@Z;CParticleEvent::ProcessPropEqualsValue;0x1006b0b0;0x7e;__cdecl;;void;CMinMax<struct_D3DXCOLOR>&;CParticleEmitterToken*&;CParticleEmitterToken*&
 ?ProcessTokenStream@CParticleEvent_Size@@UAE_NAAPAVCParticleEmitterToken@@0@Z;CParticleEvent_Size::ProcessTokenStream;0x1006b130;0xe9;__thiscall;;bool;CParticleEvent_Size*;CParticleEmitterToken**;CParticleEmitterToken**
 ?ProcessTokenStream@CParticleEvent_Color@@UAE_NAAPAVCParticleEmitterToken@@0@Z;CParticleEvent_Color::ProcessTokenStream;0x1006b220;0xe9;__thiscall;;bool;CParticleEvent_Color*;CParticleEmitterToken**;CParticleEmitterToken**
 ?ProcessTokenStream@CParticleEvent_RedColor@@UAE_NAAPAVCParticleEmitterToken@@0@Z;CParticleEvent_RedColor::ProcessTokenStream;0x1006b310;0xe9;__thiscall;;bool;CParticleEvent_RedColor*;CParticleEmitterToken**;CParticleEmitterToken**
