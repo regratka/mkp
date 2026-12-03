@@ -4,6 +4,7 @@
 #include <globals.h>
 #include <d3dx8math.h>
 
+#include "CParticle.h"
 #include "CParticleEmitterToken.h"
 #include "CMinMax.h"
 
@@ -11,13 +12,17 @@ class CParticleEvent_Alpha;
 
 class DLLEXPORT CParticleEvent : public cMagUtility {
 public:
-	/* 1000F000-1000F001 00001	*/
-	virtual void CParticleEvent::InvalidateDeviceObjects() {
+	/* 10012BA0-10012BA3 00003	*/
+	virtual void CParticleEvent::RestoreDeviceObjects(IDirect3DDevice8* param_1) {  /* 0x140 vtable*/
 	}
 
-	/* 10012BA0-10012BA3 00003	*/
-	virtual void CParticleEvent::RestoreDeviceObjects(IDirect3DDevice8* param_1) {
+	/* 1000F000-1000F001 00001	*/
+	virtual void CParticleEvent::InvalidateDeviceObjects() { /* 0x144 vtable*/
 	}
+
+	virtual void DoItToIt(CParticle& param_1); /* 0x148 vtable*/
+	virtual bool FadeAllowed(); /* 0x14c vtable*/
+	virtual bool ProcessTokenStream(CParticleEmitterToken*& param_1, CParticleEmitterToken*& param_2); /* 0x150 vtable*/
 
 	/* 1001D4C0-1001D4E6 00026	*/
 	CParticleEvent::CParticleEvent(): timeRange(0.0f,0.0f) {

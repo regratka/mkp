@@ -1,15 +1,15 @@
 {
   "measures": {
-    "fuzzy_match_percent": 32.622597,
-    "total_code": "766585",
+    "fuzzy_match_percent": 32.509327,
+    "total_code": "769256",
     "matched_code": "171014",
-    "matched_code_percent": 22.30855,
+    "matched_code_percent": 22.231092,
     "matched_data_percent": 100.0,
-    "total_functions": 3564,
+    "total_functions": 3593,
     "matched_functions": 1480,
-    "matched_functions_percent": 41.526375,
+    "matched_functions_percent": 41.191204,
     "complete_code": "74971",
-    "complete_code_percent": 9.779867,
+    "complete_code_percent": 9.74591,
     "complete_data_percent": 100.0,
     "total_units": 216,
     "complete_units": 51
@@ -5843,26 +5843,26 @@
       ],
       "functions": [
         {
-          "name": "?FadeAllowed@CParticleEvent_BlueColor@@UAE_NXZ",
+          "name": "?FadeAllowed@CParticleEvent_Alpha@@UAE_NXZ",
           "size": "3",
           "metadata": {
-            "demangled_name": "public: virtual bool __thiscall CParticleEvent_BlueColor::FadeAllowed(void)"
+            "demangled_name": "public: virtual bool __thiscall CParticleEvent_Alpha::FadeAllowed(void)"
           },
           "address": "0"
         },
         {
-          "name": "??4CParticleEvent_BlueColor@@QAEAAV0@ABV0@@Z",
+          "name": "??4CParticleEvent_Alpha@@QAEAAV0@ABV0@@Z",
           "size": "285",
           "metadata": {
-            "demangled_name": "public: class CParticleEvent_BlueColor & __thiscall CParticleEvent_BlueColor::operator=(class CParticleEvent_BlueColor const &)"
+            "demangled_name": "public: class CParticleEvent_Alpha & __thiscall CParticleEvent_Alpha::operator=(class CParticleEvent_Alpha const &)"
           },
           "address": "3"
         },
         {
-          "name": "?SetBlueColor@CParticleEvent_BlueColor@@QAEXV?$CMinMax@M@@@Z",
+          "name": "?SetAlpha@CParticleEvent_Alpha@@QAEXV?$CMinMax@M@@@Z",
           "size": "23",
           "metadata": {
-            "demangled_name": "public: void __thiscall CParticleEvent_BlueColor::SetBlueColor(class CMinMax<float>)"
+            "demangled_name": "public: void __thiscall CParticleEvent_Alpha::SetAlpha(class CMinMax<float>)"
           },
           "address": "288"
         },
@@ -5898,10 +5898,10 @@
           "address": "761"
         },
         {
-          "name": "?GetBlueColor@CParticleEvent_BlueColor@@QBE?AV?$CMinMax@M@@XZ",
+          "name": "?GetAlpha@CParticleEvent_Alpha@@QBE?AV?$CMinMax@M@@XZ",
           "size": "34",
           "metadata": {
-            "demangled_name": "public: class CMinMax<float> __thiscall CParticleEvent_BlueColor::GetBlueColor(void) const"
+            "demangled_name": "public: class CMinMax<float> __thiscall CParticleEvent_Alpha::GetAlpha(void) const"
           },
           "address": "848"
         },
@@ -5931,22 +5931,30 @@
     {
       "name": "me2/CParticleEvent_BlueColor",
       "measures": {
-        "fuzzy_match_percent": 0.56031376,
-        "total_code": "961",
+        "fuzzy_match_percent": 0.41229826,
+        "total_code": "1306",
         "matched_data_percent": 100.0,
-        "total_functions": 6,
+        "total_functions": 10,
         "complete_data_percent": 100.0,
         "total_units": 1
       },
       "sections": [
         {
           "name": ".text",
-          "size": "961",
-          "fuzzy_match_percent": 0.56031376,
+          "size": "1306",
+          "fuzzy_match_percent": 0.41229826,
           "metadata": {}
         }
       ],
       "functions": [
+        {
+          "name": "?FadeAllowed@CParticleEvent_BlueColor@@UAE_NXZ",
+          "size": "3",
+          "metadata": {
+            "demangled_name": "public: virtual bool __thiscall CParticleEvent_BlueColor::FadeAllowed(void)"
+          },
+          "address": "0"
+        },
         {
           "name": "??0CParticleEvent_BlueColor@@QAE@XZ",
           "size": "50",
@@ -5954,7 +5962,7 @@
           "metadata": {
             "demangled_name": "public: __thiscall CParticleEvent_BlueColor::CParticleEvent_BlueColor(void)"
           },
-          "address": "0"
+          "address": "3"
         },
         {
           "name": "??0CParticleEvent_BlueColor@@QAE@ABV0@@Z",
@@ -5962,7 +5970,15 @@
           "metadata": {
             "demangled_name": "public: __thiscall CParticleEvent_BlueColor::CParticleEvent_BlueColor(class CParticleEvent_BlueColor const &)"
           },
-          "address": "50"
+          "address": "53"
+        },
+        {
+          "name": "??4CParticleEvent_BlueColor@@QAEAAV0@ABV0@@Z",
+          "size": "285",
+          "metadata": {
+            "demangled_name": "public: class CParticleEvent_BlueColor & __thiscall CParticleEvent_BlueColor::operator=(class CParticleEvent_BlueColor const &)"
+          },
+          "address": "362"
         },
         {
           "name": "??1CParticleEvent_BlueColor@@UAE@XZ",
@@ -5970,13 +5986,29 @@
           "metadata": {
             "demangled_name": "public: virtual __thiscall CParticleEvent_BlueColor::~CParticleEvent_BlueColor(void)"
           },
-          "address": "359"
+          "address": "647"
         },
         {
           "name": "CParticleEvent_BlueColor::scalar_destructor",
           "size": "87",
           "metadata": {},
-          "address": "450"
+          "address": "738"
+        },
+        {
+          "name": "?SetBlueColor@CParticleEvent_BlueColor@@QAEXV?$CMinMax@M@@@Z",
+          "size": "23",
+          "metadata": {
+            "demangled_name": "public: void __thiscall CParticleEvent_BlueColor::SetBlueColor(class CMinMax<float>)"
+          },
+          "address": "825"
+        },
+        {
+          "name": "?GetBlueColor@CParticleEvent_BlueColor@@QBE?AV?$CMinMax@M@@XZ",
+          "size": "34",
+          "metadata": {
+            "demangled_name": "public: class CMinMax<float> __thiscall CParticleEvent_BlueColor::GetBlueColor(void) const"
+          },
+          "address": "848"
         },
         {
           "name": "?ProcessTokenStream@CParticleEvent_BlueColor@@UAE_NAAPAVCParticleEmitterToken@@0@Z",
@@ -5984,7 +6016,7 @@
           "metadata": {
             "demangled_name": "public: virtual bool __thiscall CParticleEvent_BlueColor::ProcessTokenStream(class CParticleEmitterToken *&, class CParticleEmitterToken *&)"
           },
-          "address": "537"
+          "address": "882"
         },
         {
           "name": "?DoItToIt@CParticleEvent_BlueColor@@UAEXAAVCParticle@@@Z",
@@ -5992,7 +6024,7 @@
           "metadata": {
             "demangled_name": "public: virtual void __thiscall CParticleEvent_BlueColor::DoItToIt(class CParticle &)"
           },
-          "address": "770"
+          "address": "1115"
         }
       ],
       "metadata": {
@@ -6004,29 +6036,37 @@
     {
       "name": "me2/CParticleEvent_Color",
       "measures": {
-        "fuzzy_match_percent": 0.28658354,
-        "total_code": "1664",
+        "fuzzy_match_percent": 0.28606778,
+        "total_code": "1667",
         "matched_data_percent": 100.0,
-        "total_functions": 9,
+        "total_functions": 10,
         "complete_data_percent": 100.0,
         "total_units": 1
       },
       "sections": [
         {
           "name": ".text",
-          "size": "1664",
-          "fuzzy_match_percent": 0.28658354,
+          "size": "1667",
+          "fuzzy_match_percent": 0.28606778,
           "metadata": {}
         }
       ],
       "functions": [
+        {
+          "name": "?FadeAllowed@CParticleEvent_Color@@UAE_NXZ",
+          "size": "3",
+          "metadata": {
+            "demangled_name": "public: virtual bool __thiscall CParticleEvent_Color::FadeAllowed(void)"
+          },
+          "address": "0"
+        },
         {
           "name": "?GetColor@CParticleEvent_Color@@QBE?AV?$CMinMax@UD3DXCOLOR@@@@XZ",
           "size": "36",
           "metadata": {
             "demangled_name": "public: class CMinMax<struct D3DXCOLOR> __thiscall CParticleEvent_Color::GetColor(void) const"
           },
-          "address": "0"
+          "address": "3"
         },
         {
           "name": "?SetColor@CParticleEvent_Color@@QAEXABV?$CMinMax@UD3DXCOLOR@@@@@Z",
@@ -6034,7 +6074,7 @@
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEvent_Color::SetColor(class CMinMax<struct D3DXCOLOR> const &)"
           },
-          "address": "36"
+          "address": "39"
         },
         {
           "name": "??0CParticleEvent_Color@@QAE@XZ",
@@ -6043,7 +6083,7 @@
           "metadata": {
             "demangled_name": "public: __thiscall CParticleEvent_Color::CParticleEvent_Color(void)"
           },
-          "address": "60"
+          "address": "63"
         },
         {
           "name": "??0CParticleEvent_Color@@QAE@ABV0@@Z",
@@ -6051,7 +6091,7 @@
           "metadata": {
             "demangled_name": "public: __thiscall CParticleEvent_Color::CParticleEvent_Color(class CParticleEvent_Color const &)"
           },
-          "address": "169"
+          "address": "172"
         },
         {
           "name": "??4CParticleEvent_Color@@QAEAAV0@ABV0@@Z",
@@ -6059,7 +6099,7 @@
           "metadata": {
             "demangled_name": "public: class CParticleEvent_Color & __thiscall CParticleEvent_Color::operator=(class CParticleEvent_Color const &)"
           },
-          "address": "475"
+          "address": "478"
         },
         {
           "name": "??1CParticleEvent_Color@@UAE@XZ",
@@ -6067,13 +6107,13 @@
           "metadata": {
             "demangled_name": "public: virtual __thiscall CParticleEvent_Color::~CParticleEvent_Color(void)"
           },
-          "address": "757"
+          "address": "760"
         },
         {
           "name": "CParticleEvent_Color::scalar_destructor",
           "size": "87",
           "metadata": {},
-          "address": "848"
+          "address": "851"
         },
         {
           "name": "?ProcessTokenStream@CParticleEvent_Color@@UAE_NAAPAVCParticleEmitterToken@@0@Z",
@@ -6081,7 +6121,7 @@
           "metadata": {
             "demangled_name": "public: virtual bool __thiscall CParticleEvent_Color::ProcessTokenStream(class CParticleEmitterToken *&, class CParticleEmitterToken *&)"
           },
-          "address": "935"
+          "address": "938"
         },
         {
           "name": "?DoItToIt@CParticleEvent_Color@@UAEXAAVCParticle@@@Z",
@@ -6089,7 +6129,7 @@
           "metadata": {
             "demangled_name": "public: virtual void __thiscall CParticleEvent_Color::DoItToIt(class CParticle &)"
           },
-          "address": "1168"
+          "address": "1171"
         }
       ],
       "metadata": {
@@ -6101,29 +6141,45 @@
     {
       "name": "me2/CParticleEvent_EventTimer",
       "measures": {
-        "fuzzy_match_percent": 0.6471894,
-        "total_code": "832",
+        "fuzzy_match_percent": 0.46782064,
+        "total_code": "1151",
         "matched_data_percent": 100.0,
-        "total_functions": 8,
+        "total_functions": 10,
         "complete_data_percent": 100.0,
         "total_units": 1
       },
       "sections": [
         {
           "name": ".text",
-          "size": "832",
-          "fuzzy_match_percent": 0.6471894,
+          "size": "1151",
+          "fuzzy_match_percent": 0.46782064,
           "metadata": {}
         }
       ],
       "functions": [
+        {
+          "name": "??4CParticleEvent_EventTimer@@QAEAAV0@ABV0@@Z",
+          "size": "285",
+          "metadata": {
+            "demangled_name": "public: class CParticleEvent_EventTimer & __thiscall CParticleEvent_EventTimer::operator=(class CParticleEvent_EventTimer const &)"
+          },
+          "address": "0"
+        },
+        {
+          "name": "?GetEventTimer@CParticleEvent_EventTimer@@QBE?AV?$CMinMax@M@@XZ",
+          "size": "34",
+          "metadata": {
+            "demangled_name": "public: class CMinMax<float> __thiscall CParticleEvent_EventTimer::GetEventTimer(void) const"
+          },
+          "address": "285"
+        },
         {
           "name": "?FadeAllowed@CParticleEvent_EventTimer@@UAE_NXZ",
           "size": "3",
           "metadata": {
             "demangled_name": "public: virtual bool __thiscall CParticleEvent_EventTimer::FadeAllowed(void)"
           },
-          "address": "0"
+          "address": "319"
         },
         {
           "name": "?SetValue@CParticleEvent_VelocityX@@QAEXABV?$CMinMax@M@@@Z",
@@ -6131,7 +6187,7 @@
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEvent_VelocityX::SetValue(class CMinMax<float> const &)"
           },
-          "address": "3"
+          "address": "322"
         },
         {
           "name": "??0CParticleEvent_EventTimer@@QAE@XZ",
@@ -6140,7 +6196,7 @@
           "metadata": {
             "demangled_name": "public: __thiscall CParticleEvent_EventTimer::CParticleEvent_EventTimer(void)"
           },
-          "address": "27"
+          "address": "346"
         },
         {
           "name": "??0CParticleEvent_EventTimer@@QAE@ABV0@@Z",
@@ -6148,7 +6204,7 @@
           "metadata": {
             "demangled_name": "public: __thiscall CParticleEvent_EventTimer::CParticleEvent_EventTimer(class CParticleEvent_EventTimer const &)"
           },
-          "address": "77"
+          "address": "396"
         },
         {
           "name": "??1CParticleEvent_EventTimer@@UAE@XZ",
@@ -6156,13 +6212,13 @@
           "metadata": {
             "demangled_name": "public: virtual __thiscall CParticleEvent_EventTimer::~CParticleEvent_EventTimer(void)"
           },
-          "address": "386"
+          "address": "705"
         },
         {
           "name": "CParticleEvent_EventTimer::scalar_destructor",
           "size": "87",
           "metadata": {},
-          "address": "477"
+          "address": "796"
         },
         {
           "name": "?ProcessTokenStream@CParticleEvent_EventTimer@@UAE_NAAPAVCParticleEmitterToken@@0@Z",
@@ -6170,7 +6226,7 @@
           "metadata": {
             "demangled_name": "public: virtual bool __thiscall CParticleEvent_EventTimer::ProcessTokenStream(class CParticleEmitterToken *&, class CParticleEmitterToken *&)"
           },
-          "address": "564"
+          "address": "883"
         },
         {
           "name": "?DoItToIt@CParticleEvent_EventTimer@@UAEXAAVCParticle@@@Z",
@@ -6178,7 +6234,7 @@
           "metadata": {
             "demangled_name": "public: virtual void __thiscall CParticleEvent_EventTimer::DoItToIt(class CParticle &)"
           },
-          "address": "797"
+          "address": "1116"
         }
       ],
       "metadata": {
@@ -6190,22 +6246,30 @@
     {
       "name": "me2/CParticleEvent_GreenColor",
       "measures": {
-        "fuzzy_match_percent": 0.56031376,
-        "total_code": "961",
+        "fuzzy_match_percent": 0.41229826,
+        "total_code": "1306",
         "matched_data_percent": 100.0,
-        "total_functions": 6,
+        "total_functions": 10,
         "complete_data_percent": 100.0,
         "total_units": 1
       },
       "sections": [
         {
           "name": ".text",
-          "size": "961",
-          "fuzzy_match_percent": 0.56031376,
+          "size": "1306",
+          "fuzzy_match_percent": 0.41229826,
           "metadata": {}
         }
       ],
       "functions": [
+        {
+          "name": "?FadeAllowed@CParticleEvent_GreenColor@@UAE_NXZ",
+          "size": "3",
+          "metadata": {
+            "demangled_name": "public: virtual bool __thiscall CParticleEvent_GreenColor::FadeAllowed(void)"
+          },
+          "address": "0"
+        },
         {
           "name": "??0CParticleEvent_GreenColor@@QAE@XZ",
           "size": "50",
@@ -6213,7 +6277,7 @@
           "metadata": {
             "demangled_name": "public: __thiscall CParticleEvent_GreenColor::CParticleEvent_GreenColor(void)"
           },
-          "address": "0"
+          "address": "3"
         },
         {
           "name": "??0CParticleEvent_GreenColor@@QAE@ABV0@@Z",
@@ -6221,7 +6285,7 @@
           "metadata": {
             "demangled_name": "public: __thiscall CParticleEvent_GreenColor::CParticleEvent_GreenColor(class CParticleEvent_GreenColor const &)"
           },
-          "address": "50"
+          "address": "53"
         },
         {
           "name": "??1CParticleEvent_GreenColor@@UAE@XZ",
@@ -6229,13 +6293,37 @@
           "metadata": {
             "demangled_name": "public: virtual __thiscall CParticleEvent_GreenColor::~CParticleEvent_GreenColor(void)"
           },
-          "address": "359"
+          "address": "362"
         },
         {
           "name": "CParticleEvent_GreenColor::scalar_destructor",
           "size": "87",
           "metadata": {},
-          "address": "450"
+          "address": "453"
+        },
+        {
+          "name": "??4CParticleEvent_GreenColor@@QAEAAV0@ABV0@@Z",
+          "size": "285",
+          "metadata": {
+            "demangled_name": "public: class CParticleEvent_GreenColor & __thiscall CParticleEvent_GreenColor::operator=(class CParticleEvent_GreenColor const &)"
+          },
+          "address": "540"
+        },
+        {
+          "name": "?SetGreenColor@CParticleEvent_GreenColor@@QAEXV?$CMinMax@M@@@Z",
+          "size": "23",
+          "metadata": {
+            "demangled_name": "public: void __thiscall CParticleEvent_GreenColor::SetGreenColor(class CMinMax<float>)"
+          },
+          "address": "825"
+        },
+        {
+          "name": "?GetGreenColor@CParticleEvent_GreenColor@@QBE?AV?$CMinMax@M@@XZ",
+          "size": "34",
+          "metadata": {
+            "demangled_name": "public: class CMinMax<float> __thiscall CParticleEvent_GreenColor::GetGreenColor(void) const"
+          },
+          "address": "848"
         },
         {
           "name": "?ProcessTokenStream@CParticleEvent_GreenColor@@UAE_NAAPAVCParticleEmitterToken@@0@Z",
@@ -6243,7 +6331,7 @@
           "metadata": {
             "demangled_name": "public: virtual bool __thiscall CParticleEvent_GreenColor::ProcessTokenStream(class CParticleEmitterToken *&, class CParticleEmitterToken *&)"
           },
-          "address": "537"
+          "address": "882"
         },
         {
           "name": "?DoItToIt@CParticleEvent_GreenColor@@UAEXAAVCParticle@@@Z",
@@ -6251,7 +6339,7 @@
           "metadata": {
             "demangled_name": "public: virtual void __thiscall CParticleEvent_GreenColor::DoItToIt(class CParticle &)"
           },
-          "address": "770"
+          "address": "1115"
         }
       ],
       "metadata": {
@@ -6263,22 +6351,30 @@
     {
       "name": "me2/CParticleEvent_RedColor",
       "measures": {
-        "fuzzy_match_percent": 0.56031376,
-        "total_code": "961",
+        "fuzzy_match_percent": 0.41229826,
+        "total_code": "1306",
         "matched_data_percent": 100.0,
-        "total_functions": 6,
+        "total_functions": 10,
         "complete_data_percent": 100.0,
         "total_units": 1
       },
       "sections": [
         {
           "name": ".text",
-          "size": "961",
-          "fuzzy_match_percent": 0.56031376,
+          "size": "1306",
+          "fuzzy_match_percent": 0.41229826,
           "metadata": {}
         }
       ],
       "functions": [
+        {
+          "name": "?FadeAllowed@CParticleEvent_RedColor@@UAE_NXZ",
+          "size": "3",
+          "metadata": {
+            "demangled_name": "public: virtual bool __thiscall CParticleEvent_RedColor::FadeAllowed(void)"
+          },
+          "address": "0"
+        },
         {
           "name": "??0CParticleEvent_RedColor@@QAE@XZ",
           "size": "50",
@@ -6286,7 +6382,7 @@
           "metadata": {
             "demangled_name": "public: __thiscall CParticleEvent_RedColor::CParticleEvent_RedColor(void)"
           },
-          "address": "0"
+          "address": "3"
         },
         {
           "name": "??0CParticleEvent_RedColor@@QAE@ABV0@@Z",
@@ -6294,7 +6390,7 @@
           "metadata": {
             "demangled_name": "public: __thiscall CParticleEvent_RedColor::CParticleEvent_RedColor(class CParticleEvent_RedColor const &)"
           },
-          "address": "50"
+          "address": "53"
         },
         {
           "name": "??1CParticleEvent_RedColor@@UAE@XZ",
@@ -6302,13 +6398,37 @@
           "metadata": {
             "demangled_name": "public: virtual __thiscall CParticleEvent_RedColor::~CParticleEvent_RedColor(void)"
           },
-          "address": "359"
+          "address": "362"
         },
         {
           "name": "CParticleEvent_RedColor::scalar_destructor",
           "size": "87",
           "metadata": {},
-          "address": "450"
+          "address": "453"
+        },
+        {
+          "name": "??4CParticleEvent_RedColor@@QAEAAV0@ABV0@@Z",
+          "size": "285",
+          "metadata": {
+            "demangled_name": "public: class CParticleEvent_RedColor & __thiscall CParticleEvent_RedColor::operator=(class CParticleEvent_RedColor const &)"
+          },
+          "address": "540"
+        },
+        {
+          "name": "?SetRedColor@CParticleEvent_RedColor@@QAEXV?$CMinMax@M@@@Z",
+          "size": "23",
+          "metadata": {
+            "demangled_name": "public: void __thiscall CParticleEvent_RedColor::SetRedColor(class CMinMax<float>)"
+          },
+          "address": "825"
+        },
+        {
+          "name": "?GetRedColor@CParticleEvent_RedColor@@QBE?AV?$CMinMax@M@@XZ",
+          "size": "34",
+          "metadata": {
+            "demangled_name": "public: class CMinMax<float> __thiscall CParticleEvent_RedColor::GetRedColor(void) const"
+          },
+          "address": "848"
         },
         {
           "name": "?ProcessTokenStream@CParticleEvent_RedColor@@UAE_NAAPAVCParticleEmitterToken@@0@Z",
@@ -6316,7 +6436,7 @@
           "metadata": {
             "demangled_name": "public: virtual bool __thiscall CParticleEvent_RedColor::ProcessTokenStream(class CParticleEmitterToken *&, class CParticleEmitterToken *&)"
           },
-          "address": "537"
+          "address": "882"
         },
         {
           "name": "?DoItToIt@CParticleEvent_RedColor@@UAEXAAVCParticle@@@Z",
@@ -6324,7 +6444,7 @@
           "metadata": {
             "demangled_name": "public: virtual void __thiscall CParticleEvent_RedColor::DoItToIt(class CParticle &)"
           },
-          "address": "770"
+          "address": "1115"
         }
       ],
       "metadata": {
@@ -6336,26 +6456,34 @@
     {
       "name": "me2/CParticleEvent_Size",
       "measures": {
-        "fuzzy_match_percent": 13.587609,
-        "total_code": "961",
+        "fuzzy_match_percent": 9.998233,
+        "total_code": "1306",
         "matched_code": "91",
-        "matched_code_percent": 9.469303,
+        "matched_code_percent": 6.967841,
         "matched_data_percent": 100.0,
-        "total_functions": 6,
+        "total_functions": 10,
         "matched_functions": 1,
-        "matched_functions_percent": 16.666668,
+        "matched_functions_percent": 10.0,
         "complete_data_percent": 100.0,
         "total_units": 1
       },
       "sections": [
         {
           "name": ".text",
-          "size": "961",
-          "fuzzy_match_percent": 13.587609,
+          "size": "1306",
+          "fuzzy_match_percent": 9.998233,
           "metadata": {}
         }
       ],
       "functions": [
+        {
+          "name": "?FadeAllowed@CParticleEvent_Size@@UAE_NXZ",
+          "size": "3",
+          "metadata": {
+            "demangled_name": "public: virtual bool __thiscall CParticleEvent_Size::FadeAllowed(void)"
+          },
+          "address": "0"
+        },
         {
           "name": "??0CParticleEvent_Size@@QAE@XZ",
           "size": "50",
@@ -6363,7 +6491,7 @@
           "metadata": {
             "demangled_name": "public: __thiscall CParticleEvent_Size::CParticleEvent_Size(void)"
           },
-          "address": "0"
+          "address": "3"
         },
         {
           "name": "??0CParticleEvent_Size@@QAE@ABV0@@Z",
@@ -6371,7 +6499,7 @@
           "metadata": {
             "demangled_name": "public: __thiscall CParticleEvent_Size::CParticleEvent_Size(class CParticleEvent_Size const &)"
           },
-          "address": "50"
+          "address": "53"
         },
         {
           "name": "??1CParticleEvent_Size@@UAE@XZ",
@@ -6380,13 +6508,37 @@
           "metadata": {
             "demangled_name": "public: virtual __thiscall CParticleEvent_Size::~CParticleEvent_Size(void)"
           },
-          "address": "359"
+          "address": "362"
         },
         {
           "name": "CParticleEvent_Size::scalar_destructor",
           "size": "87",
           "metadata": {},
-          "address": "450"
+          "address": "453"
+        },
+        {
+          "name": "??4CParticleEvent_Size@@QAEAAV0@ABV0@@Z",
+          "size": "285",
+          "metadata": {
+            "demangled_name": "public: class CParticleEvent_Size & __thiscall CParticleEvent_Size::operator=(class CParticleEvent_Size const &)"
+          },
+          "address": "540"
+        },
+        {
+          "name": "?SetSize@CParticleEvent_Size@@QAEXV?$CMinMax@M@@@Z",
+          "size": "23",
+          "metadata": {
+            "demangled_name": "public: void __thiscall CParticleEvent_Size::SetSize(class CMinMax<float>)"
+          },
+          "address": "825"
+        },
+        {
+          "name": "?GetSize@CParticleEvent_Size@@QBE?AV?$CMinMax@M@@XZ",
+          "size": "34",
+          "metadata": {
+            "demangled_name": "public: class CMinMax<float> __thiscall CParticleEvent_Size::GetSize(void) const"
+          },
+          "address": "848"
         },
         {
           "name": "?ProcessTokenStream@CParticleEvent_Size@@UAE_NAAPAVCParticleEmitterToken@@0@Z",
@@ -6394,7 +6546,7 @@
           "metadata": {
             "demangled_name": "public: virtual bool __thiscall CParticleEvent_Size::ProcessTokenStream(class CParticleEmitterToken *&, class CParticleEmitterToken *&)"
           },
-          "address": "537"
+          "address": "882"
         },
         {
           "name": "?DoItToIt@CParticleEvent_Size@@UAEXAAVCParticle@@@Z",
@@ -6402,7 +6554,7 @@
           "metadata": {
             "demangled_name": "public: virtual void __thiscall CParticleEvent_Size::DoItToIt(class CParticle &)"
           },
-          "address": "770"
+          "address": "1115"
         }
       ],
       "metadata": {
@@ -6414,29 +6566,37 @@
     {
       "name": "me2/CParticleEvent_Velocity",
       "measures": {
-        "fuzzy_match_percent": 0.31208935,
-        "total_code": "1522",
+        "fuzzy_match_percent": 0.3114754,
+        "total_code": "1525",
         "matched_data_percent": 100.0,
-        "total_functions": 9,
+        "total_functions": 10,
         "complete_data_percent": 100.0,
         "total_units": 1
       },
       "sections": [
         {
           "name": ".text",
-          "size": "1522",
-          "fuzzy_match_percent": 0.31208935,
+          "size": "1525",
+          "fuzzy_match_percent": 0.3114754,
           "metadata": {}
         }
       ],
       "functions": [
+        {
+          "name": "?FadeAllowed@CParticleEvent_Velocity@@UAE_NXZ",
+          "size": "3",
+          "metadata": {
+            "demangled_name": "public: virtual bool __thiscall CParticleEvent_Velocity::FadeAllowed(void)"
+          },
+          "address": "0"
+        },
         {
           "name": "?GetVelocity@CParticleEvent_Velocity@@QBE?AV?$CMinMax@UD3DXVECTOR3@@@@XZ",
           "size": "36",
           "metadata": {
             "demangled_name": "public: class CMinMax<struct D3DXVECTOR3> __thiscall CParticleEvent_Velocity::GetVelocity(void) const"
           },
-          "address": "0"
+          "address": "3"
         },
         {
           "name": "?SetVelocity@CParticleEvent_Velocity@@QAEXABV?$CMinMax@UD3DXVECTOR3@@@@@Z",
@@ -6444,7 +6604,7 @@
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEvent_Velocity::SetVelocity(class CMinMax<struct D3DXVECTOR3> const &)"
           },
-          "address": "36"
+          "address": "39"
         },
         {
           "name": "??0CParticleEvent_Velocity@@QAE@XZ",
@@ -6453,7 +6613,7 @@
           "metadata": {
             "demangled_name": "public: __thiscall CParticleEvent_Velocity::CParticleEvent_Velocity(void)"
           },
-          "address": "60"
+          "address": "63"
         },
         {
           "name": "??0CParticleEvent_Velocity@@QAE@ABV0@@Z",
@@ -6461,7 +6621,7 @@
           "metadata": {
             "demangled_name": "public: __thiscall CParticleEvent_Velocity::CParticleEvent_Velocity(class CParticleEvent_Velocity const &)"
           },
-          "address": "155"
+          "address": "158"
         },
         {
           "name": "??4CParticleEvent_Velocity@@QAEAAV0@ABV0@@Z",
@@ -6469,7 +6629,7 @@
           "metadata": {
             "demangled_name": "public: class CParticleEvent_Velocity & __thiscall CParticleEvent_Velocity::operator=(class CParticleEvent_Velocity const &)"
           },
-          "address": "461"
+          "address": "464"
         },
         {
           "name": "??1CParticleEvent_Velocity@@UAE@XZ",
@@ -6477,13 +6637,13 @@
           "metadata": {
             "demangled_name": "public: virtual __thiscall CParticleEvent_Velocity::~CParticleEvent_Velocity(void)"
           },
-          "address": "743"
+          "address": "746"
         },
         {
           "name": "CParticleEvent_Velocity::scalar_destructor",
           "size": "87",
           "metadata": {},
-          "address": "834"
+          "address": "837"
         },
         {
           "name": "?ProcessTokenStream@CParticleEvent_Velocity@@UAE_NAAPAVCParticleEmitterToken@@0@Z",
@@ -6491,7 +6651,7 @@
           "metadata": {
             "demangled_name": "public: virtual bool __thiscall CParticleEvent_Velocity::ProcessTokenStream(class CParticleEmitterToken *&, class CParticleEmitterToken *&)"
           },
-          "address": "921"
+          "address": "924"
         },
         {
           "name": "?DoItToIt@CParticleEvent_Velocity@@UAEXAAVCParticle@@@Z",
@@ -6499,7 +6659,7 @@
           "metadata": {
             "demangled_name": "public: virtual void __thiscall CParticleEvent_Velocity::DoItToIt(class CParticle &)"
           },
-          "address": "1154"
+          "address": "1157"
         }
       ],
       "metadata": {
@@ -6511,22 +6671,46 @@
     {
       "name": "me2/CParticleEvent_VelocityX",
       "measures": {
-        "fuzzy_match_percent": 0.56031376,
-        "total_code": "961",
+        "fuzzy_match_percent": 0.41968945,
+        "total_code": "1283",
         "matched_data_percent": 100.0,
-        "total_functions": 6,
+        "total_functions": 9,
         "complete_data_percent": 100.0,
         "total_units": 1
       },
       "sections": [
         {
           "name": ".text",
-          "size": "961",
-          "fuzzy_match_percent": 0.56031376,
+          "size": "1283",
+          "fuzzy_match_percent": 0.41968945,
           "metadata": {}
         }
       ],
       "functions": [
+        {
+          "name": "?FadeAllowed@CParticleEvent_VelocityX@@UAE_NXZ",
+          "size": "3",
+          "metadata": {
+            "demangled_name": "public: virtual bool __thiscall CParticleEvent_VelocityX::FadeAllowed(void)"
+          },
+          "address": "0"
+        },
+        {
+          "name": "??4CParticleEvent_VelocityX@@QAEAAV0@ABV0@@Z",
+          "size": "285",
+          "metadata": {
+            "demangled_name": "public: class CParticleEvent_VelocityX & __thiscall CParticleEvent_VelocityX::operator=(class CParticleEvent_VelocityX const &)"
+          },
+          "address": "3"
+        },
+        {
+          "name": "?GetValue@CParticleEvent_VelocityX@@QBE?AV?$CMinMax@M@@XZ",
+          "size": "34",
+          "metadata": {
+            "demangled_name": "public: class CMinMax<float> __thiscall CParticleEvent_VelocityX::GetValue(void) const"
+          },
+          "address": "288"
+        },
         {
           "name": "??0CParticleEvent_VelocityX@@QAE@XZ",
           "size": "50",
@@ -6534,7 +6718,7 @@
           "metadata": {
             "demangled_name": "public: __thiscall CParticleEvent_VelocityX::CParticleEvent_VelocityX(void)"
           },
-          "address": "0"
+          "address": "322"
         },
         {
           "name": "??0CParticleEvent_VelocityX@@QAE@ABV0@@Z",
@@ -6542,7 +6726,7 @@
           "metadata": {
             "demangled_name": "public: __thiscall CParticleEvent_VelocityX::CParticleEvent_VelocityX(class CParticleEvent_VelocityX const &)"
           },
-          "address": "50"
+          "address": "372"
         },
         {
           "name": "??1CParticleEvent_VelocityX@@UAE@XZ",
@@ -6550,13 +6734,13 @@
           "metadata": {
             "demangled_name": "public: virtual __thiscall CParticleEvent_VelocityX::~CParticleEvent_VelocityX(void)"
           },
-          "address": "359"
+          "address": "681"
         },
         {
           "name": "CParticleEvent_VelocityX::scalar_destructor",
           "size": "87",
           "metadata": {},
-          "address": "450"
+          "address": "772"
         },
         {
           "name": "?ProcessTokenStream@CParticleEvent_VelocityX@@UAE_NAAPAVCParticleEmitterToken@@0@Z",
@@ -6564,7 +6748,7 @@
           "metadata": {
             "demangled_name": "public: virtual bool __thiscall CParticleEvent_VelocityX::ProcessTokenStream(class CParticleEmitterToken *&, class CParticleEmitterToken *&)"
           },
-          "address": "537"
+          "address": "859"
         },
         {
           "name": "?DoItToIt@CParticleEvent_VelocityX@@UAEXAAVCParticle@@@Z",
@@ -6572,7 +6756,7 @@
           "metadata": {
             "demangled_name": "public: virtual void __thiscall CParticleEvent_VelocityX::DoItToIt(class CParticle &)"
           },
-          "address": "770"
+          "address": "1092"
         }
       ],
       "metadata": {
@@ -6584,22 +6768,46 @@
     {
       "name": "me2/CParticleEvent_VelocityY",
       "measures": {
-        "fuzzy_match_percent": 0.56031376,
-        "total_code": "961",
+        "fuzzy_match_percent": 0.41968945,
+        "total_code": "1283",
         "matched_data_percent": 100.0,
-        "total_functions": 6,
+        "total_functions": 9,
         "complete_data_percent": 100.0,
         "total_units": 1
       },
       "sections": [
         {
           "name": ".text",
-          "size": "961",
-          "fuzzy_match_percent": 0.56031376,
+          "size": "1283",
+          "fuzzy_match_percent": 0.41968945,
           "metadata": {}
         }
       ],
       "functions": [
+        {
+          "name": "?FadeAllowed@CParticleEvent_VelocityY@@UAE_NXZ",
+          "size": "3",
+          "metadata": {
+            "demangled_name": "public: virtual bool __thiscall CParticleEvent_VelocityY::FadeAllowed(void)"
+          },
+          "address": "0"
+        },
+        {
+          "name": "??4CParticleEvent_VelocityY@@QAEAAV0@ABV0@@Z",
+          "size": "285",
+          "metadata": {
+            "demangled_name": "public: class CParticleEvent_VelocityY & __thiscall CParticleEvent_VelocityY::operator=(class CParticleEvent_VelocityY const &)"
+          },
+          "address": "3"
+        },
+        {
+          "name": "?GetValue@CParticleEvent_VelocityY@@QBE?AV?$CMinMax@M@@XZ",
+          "size": "34",
+          "metadata": {
+            "demangled_name": "public: class CMinMax<float> __thiscall CParticleEvent_VelocityY::GetValue(void) const"
+          },
+          "address": "288"
+        },
         {
           "name": "??0CParticleEvent_VelocityY@@QAE@XZ",
           "size": "50",
@@ -6607,7 +6815,7 @@
           "metadata": {
             "demangled_name": "public: __thiscall CParticleEvent_VelocityY::CParticleEvent_VelocityY(void)"
           },
-          "address": "0"
+          "address": "322"
         },
         {
           "name": "??0CParticleEvent_VelocityY@@QAE@ABV0@@Z",
@@ -6615,7 +6823,7 @@
           "metadata": {
             "demangled_name": "public: __thiscall CParticleEvent_VelocityY::CParticleEvent_VelocityY(class CParticleEvent_VelocityY const &)"
           },
-          "address": "50"
+          "address": "372"
         },
         {
           "name": "??1CParticleEvent_VelocityY@@UAE@XZ",
@@ -6623,13 +6831,13 @@
           "metadata": {
             "demangled_name": "public: virtual __thiscall CParticleEvent_VelocityY::~CParticleEvent_VelocityY(void)"
           },
-          "address": "359"
+          "address": "681"
         },
         {
           "name": "CParticleEvent_VelocityY::scalar_destructor",
           "size": "87",
           "metadata": {},
-          "address": "450"
+          "address": "772"
         },
         {
           "name": "?ProcessTokenStream@CParticleEvent_VelocityY@@UAE_NAAPAVCParticleEmitterToken@@0@Z",
@@ -6637,7 +6845,7 @@
           "metadata": {
             "demangled_name": "public: virtual bool __thiscall CParticleEvent_VelocityY::ProcessTokenStream(class CParticleEmitterToken *&, class CParticleEmitterToken *&)"
           },
-          "address": "537"
+          "address": "859"
         },
         {
           "name": "?DoItToIt@CParticleEvent_VelocityY@@UAEXAAVCParticle@@@Z",
@@ -6645,7 +6853,7 @@
           "metadata": {
             "demangled_name": "public: virtual void __thiscall CParticleEvent_VelocityY::DoItToIt(class CParticle &)"
           },
-          "address": "770"
+          "address": "1092"
         }
       ],
       "metadata": {
@@ -6657,22 +6865,46 @@
     {
       "name": "me2/CParticleEvent_VelocityZ",
       "measures": {
-        "fuzzy_match_percent": 0.56031376,
-        "total_code": "961",
+        "fuzzy_match_percent": 0.41968945,
+        "total_code": "1283",
         "matched_data_percent": 100.0,
-        "total_functions": 6,
+        "total_functions": 9,
         "complete_data_percent": 100.0,
         "total_units": 1
       },
       "sections": [
         {
           "name": ".text",
-          "size": "961",
-          "fuzzy_match_percent": 0.56031376,
+          "size": "1283",
+          "fuzzy_match_percent": 0.41968945,
           "metadata": {}
         }
       ],
       "functions": [
+        {
+          "name": "?FadeAllowed@CParticleEvent_VelocityZ@@UAE_NXZ",
+          "size": "3",
+          "metadata": {
+            "demangled_name": "public: virtual bool __thiscall CParticleEvent_VelocityZ::FadeAllowed(void)"
+          },
+          "address": "0"
+        },
+        {
+          "name": "??4CParticleEvent_VelocityZ@@QAEAAV0@ABV0@@Z",
+          "size": "285",
+          "metadata": {
+            "demangled_name": "public: class CParticleEvent_VelocityZ & __thiscall CParticleEvent_VelocityZ::operator=(class CParticleEvent_VelocityZ const &)"
+          },
+          "address": "3"
+        },
+        {
+          "name": "?GetValue@CParticleEvent_VelocityZ@@QBE?AV?$CMinMax@M@@XZ",
+          "size": "34",
+          "metadata": {
+            "demangled_name": "public: class CMinMax<float> __thiscall CParticleEvent_VelocityZ::GetValue(void) const"
+          },
+          "address": "288"
+        },
         {
           "name": "??0CParticleEvent_VelocityZ@@QAE@XZ",
           "size": "50",
@@ -6680,7 +6912,7 @@
           "metadata": {
             "demangled_name": "public: __thiscall CParticleEvent_VelocityZ::CParticleEvent_VelocityZ(void)"
           },
-          "address": "0"
+          "address": "322"
         },
         {
           "name": "??0CParticleEvent_VelocityZ@@QAE@ABV0@@Z",
@@ -6688,7 +6920,7 @@
           "metadata": {
             "demangled_name": "public: __thiscall CParticleEvent_VelocityZ::CParticleEvent_VelocityZ(class CParticleEvent_VelocityZ const &)"
           },
-          "address": "50"
+          "address": "372"
         },
         {
           "name": "??1CParticleEvent_VelocityZ@@UAE@XZ",
@@ -6696,13 +6928,13 @@
           "metadata": {
             "demangled_name": "public: virtual __thiscall CParticleEvent_VelocityZ::~CParticleEvent_VelocityZ(void)"
           },
-          "address": "359"
+          "address": "681"
         },
         {
           "name": "CParticleEvent_VelocityZ::scalar_destructor",
           "size": "87",
           "metadata": {},
-          "address": "450"
+          "address": "772"
         },
         {
           "name": "?ProcessTokenStream@CParticleEvent_VelocityZ@@UAE_NAAPAVCParticleEmitterToken@@0@Z",
@@ -6710,7 +6942,7 @@
           "metadata": {
             "demangled_name": "public: virtual bool __thiscall CParticleEvent_VelocityZ::ProcessTokenStream(class CParticleEmitterToken *&, class CParticleEmitterToken *&)"
           },
-          "address": "537"
+          "address": "859"
         },
         {
           "name": "?DoItToIt@CParticleEvent_VelocityZ@@UAEXAAVCParticle@@@Z",
@@ -6718,7 +6950,7 @@
           "metadata": {
             "demangled_name": "public: virtual void __thiscall CParticleEvent_VelocityZ::DoItToIt(class CParticle &)"
           },
-          "address": "770"
+          "address": "1092"
         }
       ],
       "metadata": {
@@ -34979,16 +35211,16 @@
       "id": "Engine",
       "name": "Engine",
       "measures": {
-        "fuzzy_match_percent": 37.44389,
-        "total_code": "547317",
+        "fuzzy_match_percent": 37.262047,
+        "total_code": "549988",
         "matched_code": "128265",
-        "matched_code_percent": 23.43523,
+        "matched_code_percent": 23.321419,
         "matched_data_percent": 100.0,
-        "total_functions": 2407,
+        "total_functions": 2436,
         "matched_functions": 1097,
-        "matched_functions_percent": 45.575405,
+        "matched_functions_percent": 45.03284,
         "complete_code": "35255",
-        "complete_code_percent": 6.4414225,
+        "complete_code_percent": 6.41014,
         "complete_data_percent": 100.0,
         "total_units": 118,
         "complete_units": 16
