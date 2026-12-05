@@ -8,8 +8,6 @@
 #include "CParticleEmitterToken.h"
 #include "CMinMax.h"
 
-class CParticleEvent_Alpha;
-
 class DLLEXPORT CParticleEvent : public cMagUtility {
 public:
 	/* 10012BA0-10012BA3 00003	*/
@@ -69,7 +67,7 @@ public:
 	/* 1006B0B0 */ static void ProcessPropEqualsValue(CMinMax<D3DXCOLOR>& param_1, CParticleEmitterToken*& param_2, CParticleEmitterToken*& param_3);
 
 protected:
-	/* 0xd4c */ CParticleEvent_Alpha* alphaParticleEvent;
+	/* 0xd4c */ CParticleEvent* alphaParticleEvent;
 	/* 0xd50 */ CMinMax<float> timeRange;
 	/* 0xd58 */ float actualTime;
 	/* 0xd5c */ bool isFade;

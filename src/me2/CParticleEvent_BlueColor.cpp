@@ -1,28 +1,36 @@
 #include "CParticleEvent_BlueColor.h"
 
-/* 1001E360-1001E392 00032	*/
-CParticleEvent_BlueColor::CParticleEvent_BlueColor() {
-}
-
-/* 1001E3A0-1001E4D5 00135	*/
-CParticleEvent_BlueColor::CParticleEvent_BlueColor(CParticleEvent_BlueColor* param_1) {
-}
-
-/* 1001E600-1001E65B 0005B	*/
-CParticleEvent_BlueColor::~CParticleEvent_BlueColor() {
-}
-
-/* 1001E660-1001E6B7 00057	*/
-CParticleEvent_BlueColor* CParticleEvent_BlueColor::scalar_destructor(uchar param_1) {
-	return 0;
-}
+#include "CParticleEvent_Alpha.h"
+#include "me2_utils.h"
 
 /* 1006B4F0-1006B5D9 000E9	*/
-bool CParticleEvent_BlueColor::ProcessTokenStream(CParticleEmitterToken** param_1, CParticleEmitterToken** param_2) {
-	return 0;
+bool CParticleEvent_BlueColor::ProcessTokenStream(CParticleEmitterToken*& param_1, CParticleEmitterToken*& param_2) {
+	if (param_1->unk_d4c.find("BLUECOLOR") == std::string::npos) {
+		throw "Expecting BlueColor!";
+	}
+	
+	ProcessPropEqualsValue(blueColor, param_1, param_2);
+	return true;
 }
 
 /* 1006BFD0-1006C08F 000BF	*/
-void CParticleEvent_BlueColor::DoItToIt(CParticle* param_1) {
+void CParticleEvent_BlueColor::DoItToIt(CParticle& param_1) {
+	if (!IsFade()) {
+		param_1.unk_d68.b = RandomNumber(blueColor.min, blueColor.max);
+	}
+
+	if (alphaParticleEvent == NULL) {
+		return;
+	}
+
+	CParticleEvent_BlueColor* temp  = static_cast<CParticleEvent_BlueColor*>(alphaParticleEvent);
+	CMinMax<float> CVar1 = temp->GetBlueColor();
+	float fVar3 = RandomNumber(CVar1.min,  CVar1.max);
+	float fVar2 = alphaParticleEvent->GetActualTime() - GetActualTime();
+	if (fVar2 == 0.0f) {
+		fVar2 = 1.0f;
+	}
+
+	param_1.unk_d78.b = fVar3 - param_1.unk_d68.b / fVar2;
 }
 

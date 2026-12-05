@@ -15,8 +15,8 @@ public:
 		unk_d60 = 0.0f;
 		unk_d64 = 0.0f;
 		unk_d5c = 1.0f;
-		unk_d68 = D3DXVECTOR4(1.0f, 1.0f, 1.0f, 1.0f);
-		unk_d78 = D3DXVECTOR4(0.0f, 0.0f, 0.0f, 0.0f);
+		unk_d68 = D3DXCOLOR(1.0f, 1.0f, 1.0f, 1.0f);
+		unk_d78 = D3DXCOLOR(0.0f, 0.0f, 0.0f, 0.0f);
 		unk_d94 = D3DXVECTOR3(0.0f, 0.0f, 0.0f);
 		unk_da0 = D3DXVECTOR3(0.0f, 0.0f, 0.0f);
 		position = D3DXVECTOR3(0.0f, 0.0f, 0.0f);
@@ -66,8 +66,8 @@ public:
 	/* 0xd5c */ float unk_d5c;
 	/* 0xd60 */ float unk_d60;
 	/* 0xd64 */ float unk_d64;
-	/* 0xd68 */ D3DXVECTOR4 unk_d68;
-	/* 0xd78 */ D3DXVECTOR4 unk_d78;
+	/* 0xd68 */ D3DXCOLOR unk_d68;
+	/* 0xd78 */ D3DXCOLOR unk_d78;
 	/* 0xd88 */ D3DXVECTOR3 position;
 	/* 0xd94 */ D3DXVECTOR3 unk_d94;
 	/* 0xda0 */ D3DXVECTOR3 unk_da0;
