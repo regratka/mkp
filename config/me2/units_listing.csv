@@ -74,6 +74,7 @@ MagState,MagState,MagState::DelayedMessage_Str
 MagTerrain,MagTerrain
 MagTextureMgr,MagTextureMgr
 MagnumMesh,MagnumMesh
+me2_utils,me2_utils
 Mesh,Mesh
 VERTEX,VERTEX
 cBlob,cBlob
