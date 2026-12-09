@@ -2,7 +2,6 @@
 
 #include "me2_utils.h"
 
-
 /* 1006B130-1006B219 000E9	*/
 bool CParticleEvent_Size::ProcessTokenStream(CParticleEmitterToken*& param_1, CParticleEmitterToken*& param_2) {
 	if (param_1->unk_d4c.find("SIZE") == std::string::npos) {

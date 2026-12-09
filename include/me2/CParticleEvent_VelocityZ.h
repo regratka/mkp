@@ -3,17 +3,35 @@
 
 #include <globals.h>
 
-#include "CParticleEmitterToken.h"
-#include "CParticle.h"
+#include "CParticleEvent.h"
 
-class CParticleEvent_VelocityZ {
+class DLLEXPORT CParticleEvent_VelocityZ : public CParticleEvent {
 public:
-	/* 1001F1A0 */ CParticleEvent_VelocityZ();
-	/* 1001F1E0 */ CParticleEvent_VelocityZ(CParticleEvent_VelocityZ* param_1);
-	/* 1001F320 */ ~CParticleEvent_VelocityZ();
-	/* 1001F380 */ CParticleEvent_VelocityZ* scalar_destructor(uchar param_1);
-	/* 1006B9A0 */ bool ProcessTokenStream(CParticleEmitterToken** param_1, CParticleEmitterToken** param_2);
-	/* 1006C440 */ void DoItToIt(CParticle* param_1);
+	/* 1001D8B0-1001D8B3 00003	*/
+	bool FadeAllowed() {
+		return true;
+	}
+
+	/* 1001ECF0-1001ED12 00022	*/
+	CMinMax<float> GetValue() const {
+		return value;
+	}
+
+	/* 1001F1A0-1001F1D2 00032	*/
+	CParticleEvent_VelocityZ(): value(0,0) {
+	}
+
+	/* 1001F3F0-1001F408 00018	*/
+	void SetValue(CMinMax<float> const & param_1) {
+		value = param_1;
+	}
+	
+	/* 1006B9A0 */ bool ProcessTokenStream(CParticleEmitterToken*& param_1, CParticleEmitterToken*& param_2);
+	/* 1006C440 */ void DoItToIt(CParticle& param_1);
+private:
+	/* 0xd60 */ CMinMax<float> value;
 };
+
+STATIC_ASSERT(sizeof(CParticleEvent_VelocityZ) == 0xd68);
 
 #endif

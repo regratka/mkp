@@ -1,28 +1,34 @@
 #include "CParticleEvent_VelocityZ.h"
 
-/* 1001F1A0-1001F1D2 00032	*/
-CParticleEvent_VelocityZ::CParticleEvent_VelocityZ() {
-}
-
-/* 1001F1E0-1001F315 00135	*/
-CParticleEvent_VelocityZ::CParticleEvent_VelocityZ(CParticleEvent_VelocityZ* param_1) {
-}
-
-/* 1001F320-1001F37B 0005B	*/
-CParticleEvent_VelocityZ::~CParticleEvent_VelocityZ() {
-}
-
-/* 1001F380-1001F3D7 00057	*/
-CParticleEvent_VelocityZ* CParticleEvent_VelocityZ::scalar_destructor(uchar param_1) {
-	return 0;
-}
+#include "me2_utils.h"
 
 /* 1006B9A0-1006BA89 000E9	*/
-bool CParticleEvent_VelocityZ::ProcessTokenStream(CParticleEmitterToken** param_1, CParticleEmitterToken** param_2) {
-	return 0;
+bool CParticleEvent_VelocityZ::ProcessTokenStream(CParticleEmitterToken*& param_1, CParticleEmitterToken*& param_2) {
+	if (param_1->unk_d4c.find("VELOCITYZ") == std::string::npos) {
+		throw "Expecting VelocityZ!";
+	}
+	
+	ProcessPropEqualsValue(value, param_1, param_2);
+	return true;
 }
 
 /* 1006C440-1006C4FF 000BF	*/
-void CParticleEvent_VelocityZ::DoItToIt(CParticle* param_1) {
+void CParticleEvent_VelocityZ::DoItToIt(CParticle& param_1) {
+	if (!IsFade()) {
+		param_1.unk_d94.z = RandomNumber(value.min, value.max);
+	}
+
+	if (alphaParticleEvent == NULL) {
+		return;
+	}
+
+	CMinMax<float> CVar1 = static_cast<CParticleEvent_VelocityZ*>(alphaParticleEvent)->GetValue();
+	float fVar3 = RandomNumber(CVar1.min,  CVar1.max);
+	float fVar2 = alphaParticleEvent->GetActualTime() - GetActualTime();
+	if (fVar2 == 0.0f) {
+		fVar2 = 1.0f;
+	}
+
+	param_1.unk_da0.z  = fVar3 - param_1.unk_d94.z / fVar2;
 }
 

@@ -695,8 +695,8 @@
 ??0CParticleEvent_Alpha@@QAE@ABV0@@Z;CParticleEvent_Alpha::CParticleEvent_Alpha;0x1001e720;0x135;__thiscall;;uchar;CParticleEvent_Alpha*;CParticleEvent_Alpha*
 ??1CParticleEvent_Alpha@@UAE@XZ;CParticleEvent_Alpha::~CParticleEvent_Alpha;0x1001e860;0x5b;__thiscall;;void;CParticleEvent_Alpha*
 ??_ECParticleEvent_Alpha@@UAEPAXI@Z;CParticleEvent_Alpha::scalar_destructor;0x1001e8c0;0x57;__thiscall;;CParticleEvent_Alpha*;CParticleEvent_Alpha*;uchar
-?GetVelocity@CParticleEvent_Velocity@@QBE?AV?$CMinMax@UD3DXVECTOR3@@@@XZ;CParticleEvent_Velocity::GetVelocity;0x1001e920;0x24;__thiscall;;CMinMax<struct_D3DXVECTOR3>;CParticleEvent_Velocity*;uint*
-?SetVelocity@CParticleEvent_Velocity@@QAEXABV?$CMinMax@UD3DXVECTOR3@@@@@Z;CParticleEvent_Velocity::SetVelocity;0x1001e950;0x18;__thiscall;;void;CParticleEvent_Velocity*;CMinMax<struct_D3DXVECTOR3>*
+?GetVelocity@CParticleEvent_Velocity@@QBE?AV?$CMinMax@UD3DXVECTOR3@@@@XZ;CParticleEvent_Velocity::GetVelocity;0x1001e920;0x24;__thiscall;;CMinMax<D3DXVECTOR3>;CParticleEvent_Velocity*
+?SetVelocity@CParticleEvent_Velocity@@QAEXABV?$CMinMax@UD3DXVECTOR3@@@@@Z;CParticleEvent_Velocity::SetVelocity;0x1001e950;0x18;__thiscall;;void;CParticleEvent_Velocity*;CMinMax<D3DXVECTOR3>&
 ??0CParticleEvent_Velocity@@QAE@XZ;CParticleEvent_Velocity::CParticleEvent_Velocity;0x1001e970;0x5f;__thiscall;;uchar;CParticleEvent_Velocity*
 ??0CParticleEvent_Velocity@@QAE@ABV0@@Z;CParticleEvent_Velocity::CParticleEvent_Velocity;0x1001e9d0;0x132;__thiscall;;uchar;CParticleEvent_Velocity*;CParticleEvent_Velocity*
 ??4CParticleEvent_Velocity@@QAEAAV0@ABV0@@Z;CParticleEvent_Velocity::operator=;0x1001eb10;0x11a;__thiscall;;CParticleEvent_Velocity*;CParticleEvent_Velocity*;CParticleEvent_Velocity*
@@ -2396,7 +2396,7 @@
 ?ProcessTokenStream@CParticleEvent_BlueColor@@UAE_NAAPAVCParticleEmitterToken@@0@Z;CParticleEvent_BlueColor::ProcessTokenStream;0x1006b4f0;0xe9;__thiscall;;bool;CParticleEvent_BlueColor*;CParticleEmitterToken*&;CParticleEmitterToken*&
 ?ProcessTokenStream@CParticleEvent_Alpha@@UAE_NAAPAVCParticleEmitterToken@@0@Z;CParticleEvent_Alpha::ProcessTokenStream;0x1006b5e0;0xe9;__thiscall;;bool;CParticleEvent_Alpha*;CParticleEmitterToken*&;CParticleEmitterToken*&
 ?ProcessTokenStream@CParticleEvent_Velocity@@UAE_NAAPAVCParticleEmitterToken@@0@Z;CParticleEvent_Velocity::ProcessTokenStream;0x1006b6d0;0xe9;__thiscall;;bool;CParticleEvent_Velocity*;CParticleEmitterToken*&;CParticleEmitterToken*&
-?ProcessTokenStream@CParticleEvent_VelocityX@@UAE_NAAPAVCParticleEmitterToken@@0@Z;CParticleEvent_VelocityX::ProcessTokenStream;0x1006b7c0;0xe9;__thiscall;;bool;CParticleEvent_VelocityX*;CParticleEmitterToken*&;CParticleEmitterToken**
+?ProcessTokenStream@CParticleEvent_VelocityX@@UAE_NAAPAVCParticleEmitterToken@@0@Z;CParticleEvent_VelocityX::ProcessTokenStream;0x1006b7c0;0xe9;__thiscall;;bool;CParticleEvent_VelocityX*;CParticleEmitterToken*&;CParticleEmitterToken*&
 ?ProcessTokenStream@CParticleEvent_VelocityY@@UAE_NAAPAVCParticleEmitterToken@@0@Z;CParticleEvent_VelocityY::ProcessTokenStream;0x1006b8b0;0xe9;__thiscall;;bool;CParticleEvent_VelocityY*;CParticleEmitterToken*&;CParticleEmitterToken*&
 ?ProcessTokenStream@CParticleEvent_VelocityZ@@UAE_NAAPAVCParticleEmitterToken@@0@Z;CParticleEvent_VelocityZ::ProcessTokenStream;0x1006b9a0;0xe9;__thiscall;;bool;CParticleEvent_VelocityZ*;CParticleEmitterToken*&;CParticleEmitterToken*&
 ?ProcessTokenStream@CParticleEvent_EventTimer@@UAE_NAAPAVCParticleEmitterToken@@0@Z;CParticleEvent_EventTimer::ProcessTokenStream;0x1006ba90;0xe9;__thiscall;;bool;CParticleEvent_EventTimer*;CParticleEmitterToken*&;CParticleEmitterToken*&

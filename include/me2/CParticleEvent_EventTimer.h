@@ -9,23 +9,23 @@
 class DLLEXPORT CParticleEvent_EventTimer : public CParticleEvent {
 public:
 	/* 1001ECF0-1001ED12 00022	*/
-	CMinMax<float> CParticleEvent_EventTimer::GetEventTimer() const {
+	CMinMax<float> GetEventTimer() const {
 		return eventTimer;
 	}
 
 	/* 1001F3E0-1001F3E3 00003	*/
-	bool CParticleEvent_EventTimer::FadeAllowed() {
+	bool FadeAllowed() {
 		return false;
 	}
 
 	/* 1001F3F0-1001F408 00018	*/
-	void CParticleEvent_EventTimer::SetEventTimer(CMinMax<float> const & param_1) {
+	void SetEventTimer(CMinMax<float> const & param_1) {
 		eventTimer = param_1;
 
 	}
 
 	/* 1001F410-1001F442 00032	*/
-	CParticleEvent_EventTimer::CParticleEvent_EventTimer(): eventTimer(0,0) {
+	CParticleEvent_EventTimer(): eventTimer(0,0) {
 	}
 
 	/* 1006BA90 */ bool ProcessTokenStream(CParticleEmitterToken*& param_1, CParticleEmitterToken*& param_2);
