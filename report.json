@@ -1,13 +1,13 @@
 {
   "measures": {
-    "fuzzy_match_percent": 33.514374,
+    "fuzzy_match_percent": 33.66532,
     "total_code": "769441",
-    "matched_code": "177846",
-    "matched_code_percent": 23.113663,
+    "matched_code": "178870",
+    "matched_code_percent": 23.246748,
     "matched_data_percent": 100.0,
     "total_functions": 3598,
-    "matched_functions": 1536,
-    "matched_functions_percent": 42.690384,
+    "matched_functions": 1544,
+    "matched_functions_percent": 42.91273,
     "complete_code": "76122",
     "complete_code_percent": 9.893156,
     "complete_data_percent": 100.0,
@@ -4362,7 +4362,7 @@
     {
       "name": "me2/CParticleEmitter",
       "measures": {
-        "fuzzy_match_percent": 43.480724,
+        "fuzzy_match_percent": 43.59141,
         "total_code": "16043",
         "matched_code": "3448",
         "matched_code_percent": 21.492239,
@@ -4377,7 +4377,7 @@
         {
           "name": ".text",
           "size": "16043",
-          "fuzzy_match_percent": 43.480724,
+          "fuzzy_match_percent": 43.59141,
           "metadata": {}
         }
       ],
@@ -4547,7 +4547,7 @@
         {
           "name": "?EventFactory@CParticleEmitter@@SAPAVCParticleEvent@@V?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
           "size": "1356",
-          "fuzzy_match_percent": 23.276712,
+          "fuzzy_match_percent": 24.586302,
           "metadata": {
             "demangled_name": "public: static class CParticleEvent * __cdecl CParticleEmitter::EventFactory(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char> >)"
           },
@@ -6552,14 +6552,14 @@
     {
       "name": "me2/CParticleEvent_Size",
       "measures": {
-        "fuzzy_match_percent": 9.998233,
+        "fuzzy_match_percent": 97.56795,
         "total_code": "1306",
-        "matched_code": "91",
-        "matched_code_percent": 6.967841,
+        "matched_code": "1115",
+        "matched_code_percent": 85.37519,
         "matched_data_percent": 100.0,
         "total_functions": 10,
-        "matched_functions": 1,
-        "matched_functions_percent": 10.0,
+        "matched_functions": 9,
+        "matched_functions_percent": 90.0,
         "complete_data_percent": 100.0,
         "total_units": 1
       },
@@ -6567,7 +6567,7 @@
         {
           "name": ".text",
           "size": "1306",
-          "fuzzy_match_percent": 9.998233,
+          "fuzzy_match_percent": 97.56795,
           "metadata": {}
         }
       ],
@@ -6575,6 +6575,7 @@
         {
           "name": "?FadeAllowed@CParticleEvent_Size@@UAE_NXZ",
           "size": "3",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: virtual bool __thiscall CParticleEvent_Size::FadeAllowed(void)"
           },
@@ -6583,7 +6584,7 @@
         {
           "name": "??0CParticleEvent_Size@@QAE@XZ",
           "size": "50",
-          "fuzzy_match_percent": 79.15385,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: __thiscall CParticleEvent_Size::CParticleEvent_Size(void)"
           },
@@ -6592,6 +6593,7 @@
         {
           "name": "??0CParticleEvent_Size@@QAE@ABV0@@Z",
           "size": "309",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: __thiscall CParticleEvent_Size::CParticleEvent_Size(class CParticleEvent_Size const &)"
           },
@@ -6609,6 +6611,7 @@
         {
           "name": "??_ECParticleEvent_Size@@UAEPAXI@Z",
           "size": "87",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: virtual void * __thiscall CParticleEvent_Size::`vector deleting destructor'(unsigned int)"
           },
@@ -6617,6 +6620,7 @@
         {
           "name": "??4CParticleEvent_Size@@QAEAAV0@ABV0@@Z",
           "size": "285",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: class CParticleEvent_Size & __thiscall CParticleEvent_Size::operator=(class CParticleEvent_Size const &)"
           },
@@ -6625,6 +6629,7 @@
         {
           "name": "?SetSize@CParticleEvent_Size@@QAEXV?$CMinMax@M@@@Z",
           "size": "23",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEvent_Size::SetSize(class CMinMax<float>)"
           },
@@ -6633,6 +6638,7 @@
         {
           "name": "?GetSize@CParticleEvent_Size@@QBE?AV?$CMinMax@M@@XZ",
           "size": "34",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: class CMinMax<float> __thiscall CParticleEvent_Size::GetSize(void) const"
           },
@@ -6641,6 +6647,7 @@
         {
           "name": "?ProcessTokenStream@CParticleEvent_Size@@UAE_NAAPAVCParticleEmitterToken@@0@Z",
           "size": "233",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: virtual bool __thiscall CParticleEvent_Size::ProcessTokenStream(class CParticleEmitterToken *&, class CParticleEmitterToken *&)"
           },
@@ -6649,6 +6656,7 @@
         {
           "name": "?DoItToIt@CParticleEvent_Size@@UAEXAAVCParticle@@@Z",
           "size": "191",
+          "fuzzy_match_percent": 83.37037,
           "metadata": {
             "demangled_name": "public: virtual void __thiscall CParticleEvent_Size::DoItToIt(class CParticle &)"
           },
@@ -35389,14 +35397,14 @@
       "id": "Engine",
       "name": "Engine",
       "measures": {
-        "fuzzy_match_percent": 38.666054,
+        "fuzzy_match_percent": 38.877155,
         "total_code": "550173",
-        "matched_code": "135097",
-        "matched_code_percent": 24.555367,
+        "matched_code": "136121",
+        "matched_code_percent": 24.74149,
         "matched_data_percent": 100.0,
         "total_functions": 2441,
-        "matched_functions": 1153,
-        "matched_functions_percent": 47.23474,
+        "matched_functions": 1161,
+        "matched_functions_percent": 47.562473,
         "complete_code": "36406",
         "complete_code_percent": 6.6171913,
         "complete_data_percent": 100.0,
