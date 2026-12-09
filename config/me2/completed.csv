@@ -11,6 +11,7 @@ cMagTime
 CParticle
 CParticleEmitterToken
 CParticleEvent
+CParticleEvent_EventTimer
 CRay
 MagRelayMachine
 pgVec2

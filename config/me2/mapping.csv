@@ -724,7 +724,10 @@
 ??1CParticleEvent_VelocityZ@@UAE@XZ;CParticleEvent_VelocityZ::~CParticleEvent_VelocityZ;0x1001f320;0x5b;__thiscall;;void;CParticleEvent_VelocityZ*
 ??_ECParticleEvent_VelocityZ@@UAEPAXI@Z;CParticleEvent_VelocityZ::scalar_destructor;0x1001f380;0x57;__thiscall;;CParticleEvent_VelocityZ*;CParticleEvent_VelocityZ*;uchar
 ?FadeAllowed@CParticleEvent_EventTimer@@UAE_NXZ;CParticleEvent_EventTimer::FadeAllowed;0x1001f3e0;0x3;__thiscall;;bool;CParticleEvent_EventTimer*
-?SetValue@CParticleEvent_VelocityX@@QAEXABV?$CMinMax@M@@@Z;CParticleEvent_EventTimer::SetEventTimer;0x1001f3f0;0x18;__thiscall;;void;CParticleEvent_EventTimer*;CMinMax<float>*
+?SetEventTimer@CParticleEvent_EventTimer@@QAEXABV?$CMinMax@M@@@Z;CParticleEvent_EventTimer::SetEventTimer;0x1001f3f0;0x18;__thiscall;;void;CParticleEvent_EventTimer*;CMinMax<float>&
+?SetValue@CParticleEvent_VelocityX@@QAEXABV?$CMinMax@M@@@Z;CParticleEvent_VelocityX::SetValue;0x1001f3f0;0x18;__thiscall;;void;CParticleEvent_VelocityX*;CMinMax<float>&
+?SetValue@CParticleEvent_VelocityY@@QAEXABV?$CMinMax@M@@@Z;CParticleEvent_VelocityY::SetValue;0x1001f3f0;0x18;__thiscall;;void;CParticleEvent_VelocityY*;CMinMax<float>&
+?SetValue@CParticleEvent_VelocityZ@@QAEXABV?$CMinMax@M@@@Z;CParticleEvent_VelocityZ::SetValue;0x1001f3f0;0x18;__thiscall;;void;CParticleEvent_VelocityZ*;CMinMax<float>&
 ??0CParticleEvent_EventTimer@@QAE@XZ;CParticleEvent_EventTimer::CParticleEvent_EventTimer;0x1001f410;0x32;__thiscall;;uchar;CParticleEvent_EventTimer*
 ??0CParticleEvent_EventTimer@@QAE@ABV0@@Z;CParticleEvent_EventTimer::CParticleEvent_EventTimer;0x1001f450;0x135;__thiscall;;uchar;CParticleEvent_EventTimer*;CParticleEvent_EventTimer*
 ??1CParticleEvent_EventTimer@@UAE@XZ;CParticleEvent_EventTimer::~CParticleEvent_EventTimer;0x1001f590;0x5b;__thiscall;;void;CParticleEvent_EventTimer*
