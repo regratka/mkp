@@ -12,73 +12,82 @@ class DLLEXPORT CParticleEventSequence : public cMagUtility {
 public:
 	/* 1000FFA0-1000FFAD 0000D	*/
 	void SetLoops(int param_1) {
+		loops = param_1;
 	}
 
 	/* 1000FFB0-1000FFBD 0000D	*/
 	void SetLoop(int param_1) {
+		loop = param_1;
 	}
 
 	/* 1001F650-1001F672 00022	*/
-	CMinMax<float> GetLifetime(uint* param_1) {
-		return CMinMax<float>(0,0);
+	CMinMax<float> GetLifetime() const {
+		return lifeTime;
 	}
 
 	/* 1001F680-1001F697 00017	*/
-	void SetLifetime(uint param_1, uint param_2) {
+	void SetLifetime(CMinMax<float> param_1) {
+		lifeTime = param_1;
 	}
 
 	/* 1001F6A0-1001F6A7 00007	*/
-	int GetSrcBlendMode() {
-		return 0;
+	int GetSrcBlendMode() const {
+		return srcBlendMode;
 	}
 
 	/* 1001F6B0-1001F6BD 0000D	*/
 	void SetSrcBlendMode(int param_1) {
+		srcBlendMode = param_1;
 	}
 
 	/* 1001F6C0-1001F6C7 00007	*/
-	int GetDestBlendMode() {
-		return 0;
+	int GetDestBlendMode() const {
+		return destBlendMode;
 	}
 
 	/* 1001F6D0-1001F6DD 0000D	*/
 	void SetDestBlendMode(int param_1) {
+		destBlendMode = param_1;
 	}
 
 	/* 1001F6E0-1001F702 00022	*/
-	CMinMax<float> GetEmitRate(uint* param_1) {
-		return CMinMax<float>(0,0);
+	CMinMax<float> GetEmitRate() const {
+		return emitRate;
 	}
 
 	/* 1001F710-1001F727 00017	*/
-	void SetEmitRate(uint param_1, uint param_2) {
+	void SetEmitRate(CMinMax<float> param_1) {
+		emitRate = param_1;
 	}
 
 	/* 1001F730-1001F754 00024	*/
-	CMinMax<D3DXVECTOR3> GetEmitRadius(uint* param_1) {
-		return CMinMax<D3DXVECTOR3>(0,0);
+	CMinMax<D3DXVECTOR3> GetEmitRadius() const {
+		return emitRadius;
 	}
 
 	/* 1001F760-1001F778 00018	*/
-	void SetEmitRadius(CMinMax<D3DXVECTOR3>* param_1) {
+	void SetEmitRadius(CMinMax<D3DXVECTOR3> const & param_1) {
+		emitRadius = param_1;
 	}
 
 	/* 1001F780-1001F7A4 00024	*/
-	CMinMax<D3DXVECTOR3> GetGravity(uint* param_1) {
-		return CMinMax<D3DXVECTOR3>(0,0);
+	CMinMax<D3DXVECTOR3> GetGravity() const {
+		return gravity;
 	}
 
 	/* 1001F7B0-1001F7C8 00018	*/
-	void SetGravity(CMinMax<D3DXVECTOR3>* param_1) {
+	void SetGravity(CMinMax<D3DXVECTOR3> const & param_1) {
+		gravity = param_1;
 	}
 
 	/* 1001F7D0-1001F8FE 0012E	*/
-	CParticleEventSequence* GetName(CParticleEventSequence* param_1) {
-		return 0;
+	std::string GetName() const {
+		return name;
 	}
 
 	/* 1001F900-1001FA33 00133	*/
-	void SetName(std::string* param_1) {
+	void SetName(std::string const & param_1) {
+		name = param_1;
 	}
 
 	/* 1001FA40-1001FA51 00011	*/
@@ -87,90 +96,99 @@ public:
 	}
 
 	/* 1001FA60-1001FA67 00007	*/
-	int GetNumParticles() {
-		return 0;
+	int GetNumParticles() const {
+		return numParticles;
 	}
 
 	/* 1001FA70-1001FA7D 0000D	*/
 	void SetNumParticles(int param_1) {
+		numParticles = param_1;
 	}
 
 	/* 1001FA80-1001FA87 00007	*/
 	int GetLoops() {
-		return 0;
+		return loops;
 	}
 
 	/* 1001FA90-1001FA97 00007	*/
 	int GetLoop() {
-		return 0;
+		return loop;
 	}
 
 	/* 1001FAA0-1001FAB4 00014	*/
 	void SetAnimFrames(int param_1) {
+		animEnabled = true;
+		animFrames = param_1;
 	}
 
 	/* 1001FAC0-1001FAC7 00007	*/
 	int GetAnimFrames() {
-		return 0;
+		return animFrames;
 	}
 
 	/* 1001FAD0-1001FADD 0000D	*/
 	void SetFrameWidth(int param_1) {
+		frameWidth = param_1;
 	}
 
 	/* 1001FAE0-1001FAE7 00007	*/
 	int GetFrameWidth() {
-		return 0;
+		return frameWidth;
 	}
 
 	/* 1001FAF0-1001FAFD 0000D	*/
 	void SetFrameHeight(int param_1) {
+		frameHeight = param_1;
 	}
 
 	/* 1001FB00-1001FB07 00007	*/
 	int GetFrameHeight() {
-		return 0;
+		return frameHeight;
 	}
 
 	/* 1001FB10-1001FB1D 0000D	*/
 	void SetFramesPerLine(int param_1) {
+		framesPerLine = param_1;
 	}
 
 	/* 1001FB20-1001FB27 00007	*/
 	int GetFramesPerLine() {
-		return 0;
+		return framesPerLine;
 	}
 
 	/* 1001FB30-1001FB47 00017	*/
-	void SetAnimDelay(uint param_1, uint param_2) {
+	void SetAnimDelay(CMinMax<float> param_1) {
+		animDelay = param_1;
 	}
 
 	/* 1001FB50-1001FB72 00022	*/
-	void GetAnimDelay() {
+	CMinMax<float> GetAnimDelay() {
+		return animDelay;
 	}
 
 	/* 1001FB80-1001FB87 00007	*/
 	bool IsEnableAnim() {
-		return 0;
+		return animEnabled;
 	}
 
 	/* 1001FB90-1001FBB4 00024	*/
-	CMinMax<D3DXVECTOR3> GetSpawnDir(uint* param_1) {
-		return CMinMax<D3DXVECTOR3>(0,0);
+	CMinMax<D3DXVECTOR3> GetSpawnDir() const {
+		return spawnDir;
 	}
 
 	/* 1001FBC0-1001FBD8 00018	*/
-	void SetSpawnDir(CMinMax<D3DXVECTOR3>* param_1) {
+	void SetSpawnDir(CMinMax<D3DXVECTOR3> const & param_1) {
+		spawnDir = param_1;
 	}
 
 	/* 1001FBE0-1001FD0E 0012E	*/
-	CParticleEventSequence* GetTextureFilename(CParticleEventSequence* param_1) {
-		return 0;
+	std::string GetTextureFilename() const {
+		return textureFilename;
 	}
 
 	/* 1001FD10-1001FD17 00007	*/
-	uchar GetTexture() {
-		return 0;
+	IDirect3DTexture8* GetTexture() const {
+		return texture;
 	}
 
 	/* 1001FD20-1001FD59 00039	*/
@@ -225,7 +243,7 @@ private:
 	/* 0xe38 */ int unk_e38;
 	/* 0xe3c */ std::string name;
 	/* 0xe4c */ float unk_e4c;
-	/* 0xe50 */ void* vertexBuffer2;
+	/* 0xe50 */ IDirect3DVertexBuffer8* vertexBuffer2;
 	/* 0xe54 */ char textureName[255];
 
 };

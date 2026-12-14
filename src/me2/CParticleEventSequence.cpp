@@ -1,9 +1,25 @@
 #include "CParticleEventSequence.h"
 
+#include "cMagEngineMgr.h"
+
 
 /* 1006C5E0-1006C7BC 001DC	*/
 CParticleEventSequence::CParticleEventSequence(): lifeTime(0,0), emitRate(0,0), animDelay(0,0), 
-	spawnDir(D3DXVECTOR3(), D3DXVECTOR3()), emitRadius(D3DXVECTOR3(), D3DXVECTOR3()), gravity(D3DXVECTOR3(), D3DXVECTOR3()) {
+		spawnDir(D3DXVECTOR3(), D3DXVECTOR3()), emitRadius(D3DXVECTOR3(), D3DXVECTOR3()), gravity(D3DXVECTOR3(), D3DXVECTOR3()) {
+	device = NULL;
+	texture = NULL;
+	particlesArray = NULL;
+	Reset();
+	vertexBuffer = NULL;
+	CreateQuad(&vertexBuffer, D3DPOOL_MANAGED, 1.0f, -1, cMagEngineMgr::getInstance()->engine, 1.0f, 1.0f, true);
+	unk_d88 = 0.0f;
+	unk_d8c = 0.0f;
+	unk_d90 = 0.0f;
+	unk_d4c = false;
+	unk_d6c = 0.0f;
+	unk_d70 = 0.0f;
+
+	cMagEngineMgr::getInstance()->engine->CreateVertexBuffer(0x60, 8, 0x142, D3DPOOL_MANAGED, &vertexBuffer2);
 }
 
 /* 1006C7C0-1006C8AB 000EB	*/

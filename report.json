@@ -1,15 +1,15 @@
 {
   "measures": {
-    "fuzzy_match_percent": 34.337303,
-    "total_code": "769441",
-    "matched_code": "183375",
-    "matched_code_percent": 23.832235,
+    "fuzzy_match_percent": 34.84322,
+    "total_code": "769496",
+    "matched_code": "186882",
+    "matched_code_percent": 24.286287,
     "matched_data_percent": 100.0,
-    "total_functions": 3598,
-    "matched_functions": 1580,
-    "matched_functions_percent": 43.913284,
+    "total_functions": 3603,
+    "matched_functions": 1619,
+    "matched_functions_percent": 44.934776,
     "complete_code": "76122",
-    "complete_code_percent": 9.893156,
+    "complete_code_percent": 9.892448,
     "complete_data_percent": 100.0,
     "total_units": 217,
     "complete_units": 52
@@ -5345,57 +5345,66 @@
     {
       "name": "me2/CParticleEventSequence",
       "measures": {
-        "fuzzy_match_percent": 1.0935171,
-        "total_code": "11523",
+        "fuzzy_match_percent": 35.006905,
+        "total_code": "11526",
+        "matched_code": "3504",
+        "matched_code_percent": 30.400833,
         "matched_data_percent": 100.0,
-        "total_functions": 54,
+        "total_functions": 55,
+        "matched_functions": 38,
+        "matched_functions_percent": 69.09091,
         "complete_data_percent": 100.0,
         "total_units": 1
       },
       "sections": [
         {
           "name": ".text",
-          "size": "11523",
-          "fuzzy_match_percent": 1.0935171,
+          "size": "11526",
+          "fuzzy_match_percent": 35.006905,
           "metadata": {}
         }
       ],
       "functions": [
         {
-          "name": "?SetRotationPitch@cMagBillboard@@QAEXM@Z",
+          "name": "?SetLoops@CParticleEventSequence@@QAEXH@Z",
           "size": "13",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
-            "demangled_name": "public: void __thiscall cMagBillboard::SetRotationPitch(float)"
+            "demangled_name": "public: void __thiscall CParticleEventSequence::SetLoops(int)"
           },
           "address": "0"
         },
         {
-          "name": "?SetRotationRoll@cMagBillboard@@QAEXM@Z",
+          "name": "?SetLoop@CParticleEventSequence@@QAEXH@Z",
           "size": "13",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
-            "demangled_name": "public: void __thiscall cMagBillboard::SetRotationRoll(float)"
+            "demangled_name": "public: void __thiscall CParticleEventSequence::SetLoop(int)"
           },
           "address": "13"
         },
         {
           "name": "?GetLifetime@CParticleEventSequence@@QBE?AV?$CMinMax@M@@XZ",
           "size": "34",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: class CMinMax<float> __thiscall CParticleEventSequence::GetLifetime(void) const"
           },
           "address": "26"
         },
         {
-          "name": "?SetScale@cMagBillboard@@QAEXUD3DXVECTOR2@@@Z",
+          "name": "?SetLifetime@CParticleEventSequence@@QAEXV?$CMinMax@M@@@Z",
           "size": "23",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
-            "demangled_name": "public: void __thiscall cMagBillboard::SetScale(struct D3DXVECTOR2)"
+            "demangled_name": "public: void __thiscall CParticleEventSequence::SetLifetime(class CMinMax<float>)"
           },
           "address": "60"
         },
         {
           "name": "?GetSrcBlendMode@CParticleEventSequence@@QBEHXZ",
           "size": "7",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: int __thiscall CParticleEventSequence::GetSrcBlendMode(void) const"
           },
@@ -5404,7 +5413,7 @@
         {
           "name": "?SetSrcBlendMode@CParticleEventSequence@@QAEXH@Z",
           "size": "13",
-          "fuzzy_match_percent": 33.333332,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEventSequence::SetSrcBlendMode(int)"
           },
@@ -5413,6 +5422,7 @@
         {
           "name": "?GetDestBlendMode@CParticleEventSequence@@QBEHXZ",
           "size": "7",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: int __thiscall CParticleEventSequence::GetDestBlendMode(void) const"
           },
@@ -5421,7 +5431,7 @@
         {
           "name": "?SetDestBlendMode@CParticleEventSequence@@QAEXH@Z",
           "size": "13",
-          "fuzzy_match_percent": 33.333332,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEventSequence::SetDestBlendMode(int)"
           },
@@ -5430,6 +5440,7 @@
         {
           "name": "?GetEmitRate@CParticleEventSequence@@QBE?AV?$CMinMax@M@@XZ",
           "size": "34",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: class CMinMax<float> __thiscall CParticleEventSequence::GetEmitRate(void) const"
           },
@@ -5438,6 +5449,7 @@
         {
           "name": "?SetEmitRate@CParticleEventSequence@@QAEXV?$CMinMax@M@@@Z",
           "size": "23",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEventSequence::SetEmitRate(class CMinMax<float>)"
           },
@@ -5446,6 +5458,7 @@
         {
           "name": "?GetEmitRadius@CParticleEventSequence@@QBE?AV?$CMinMax@UD3DXVECTOR3@@@@XZ",
           "size": "36",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: class CMinMax<struct D3DXVECTOR3> __thiscall CParticleEventSequence::GetEmitRadius(void) const"
           },
@@ -5454,6 +5467,7 @@
         {
           "name": "?SetEmitRadius@CParticleEventSequence@@QAEXABV?$CMinMax@UD3DXVECTOR3@@@@@Z",
           "size": "24",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEventSequence::SetEmitRadius(class CMinMax<struct D3DXVECTOR3> const &)"
           },
@@ -5462,6 +5476,7 @@
         {
           "name": "?GetGravity@CParticleEventSequence@@QBE?AV?$CMinMax@UD3DXVECTOR3@@@@XZ",
           "size": "36",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: class CMinMax<struct D3DXVECTOR3> __thiscall CParticleEventSequence::GetGravity(void) const"
           },
@@ -5470,6 +5485,7 @@
         {
           "name": "?SetGravity@CParticleEventSequence@@QAEXABV?$CMinMax@UD3DXVECTOR3@@@@@Z",
           "size": "24",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEventSequence::SetGravity(class CMinMax<struct D3DXVECTOR3> const &)"
           },
@@ -5478,6 +5494,7 @@
         {
           "name": "?GetName@CParticleEventSequence@@QBE?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
           "size": "302",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char> > __thiscall CParticleEventSequence::GetName(void) const"
           },
@@ -5486,6 +5503,7 @@
         {
           "name": "?SetName@CParticleEventSequence@@QAEXABV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z",
           "size": "307",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEventSequence::SetName(class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char> > const &)"
           },
@@ -5503,6 +5521,7 @@
         {
           "name": "?GetNumParticles@CParticleEventSequence@@QBEHXZ",
           "size": "7",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: int __thiscall CParticleEventSequence::GetNumParticles(void) const"
           },
@@ -5511,7 +5530,7 @@
         {
           "name": "?SetNumParticles@CParticleEventSequence@@QAEXH@Z",
           "size": "13",
-          "fuzzy_match_percent": 33.333332,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEventSequence::SetNumParticles(int)"
           },
@@ -5520,7 +5539,7 @@
         {
           "name": "?GetLoops@CParticleEventSequence@@QAEHXZ",
           "size": "7",
-          "fuzzy_match_percent": 70.0,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: int __thiscall CParticleEventSequence::GetLoops(void)"
           },
@@ -5529,7 +5548,7 @@
         {
           "name": "?GetLoop@CParticleEventSequence@@QAEHXZ",
           "size": "7",
-          "fuzzy_match_percent": 70.0,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: int __thiscall CParticleEventSequence::GetLoop(void)"
           },
@@ -5538,7 +5557,7 @@
         {
           "name": "?SetAnimFrames@CParticleEventSequence@@QAEXH@Z",
           "size": "20",
-          "fuzzy_match_percent": 25.0,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEventSequence::SetAnimFrames(int)"
           },
@@ -5547,7 +5566,7 @@
         {
           "name": "?GetAnimFrames@CParticleEventSequence@@QAEHXZ",
           "size": "7",
-          "fuzzy_match_percent": 70.0,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: int __thiscall CParticleEventSequence::GetAnimFrames(void)"
           },
@@ -5556,7 +5575,7 @@
         {
           "name": "?SetFrameWidth@CParticleEventSequence@@QAEXH@Z",
           "size": "13",
-          "fuzzy_match_percent": 33.333332,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEventSequence::SetFrameWidth(int)"
           },
@@ -5565,7 +5584,7 @@
         {
           "name": "?GetFrameWidth@CParticleEventSequence@@QAEHXZ",
           "size": "7",
-          "fuzzy_match_percent": 70.0,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: int __thiscall CParticleEventSequence::GetFrameWidth(void)"
           },
@@ -5574,7 +5593,7 @@
         {
           "name": "?SetFrameHeight@CParticleEventSequence@@QAEXH@Z",
           "size": "13",
-          "fuzzy_match_percent": 33.333332,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEventSequence::SetFrameHeight(int)"
           },
@@ -5583,7 +5602,7 @@
         {
           "name": "?GetFrameHeight@CParticleEventSequence@@QAEHXZ",
           "size": "7",
-          "fuzzy_match_percent": 70.0,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: int __thiscall CParticleEventSequence::GetFrameHeight(void)"
           },
@@ -5592,7 +5611,7 @@
         {
           "name": "?SetFramesPerLine@CParticleEventSequence@@QAEXH@Z",
           "size": "13",
-          "fuzzy_match_percent": 33.333332,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEventSequence::SetFramesPerLine(int)"
           },
@@ -5601,7 +5620,7 @@
         {
           "name": "?GetFramesPerLine@CParticleEventSequence@@QAEHXZ",
           "size": "7",
-          "fuzzy_match_percent": 70.0,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: int __thiscall CParticleEventSequence::GetFramesPerLine(void)"
           },
@@ -5610,6 +5629,7 @@
         {
           "name": "?SetAnimDelay@CParticleEventSequence@@QAEXV?$CMinMax@M@@@Z",
           "size": "23",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEventSequence::SetAnimDelay(class CMinMax<float>)"
           },
@@ -5618,6 +5638,7 @@
         {
           "name": "?GetAnimDelay@CParticleEventSequence@@QAE?AV?$CMinMax@M@@XZ",
           "size": "34",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: class CMinMax<float> __thiscall CParticleEventSequence::GetAnimDelay(void)"
           },
@@ -5626,7 +5647,7 @@
         {
           "name": "?IsEnableAnim@CParticleEventSequence@@QAE_NXZ",
           "size": "7",
-          "fuzzy_match_percent": 70.0,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: bool __thiscall CParticleEventSequence::IsEnableAnim(void)"
           },
@@ -5635,6 +5656,7 @@
         {
           "name": "?GetSpawnDir@CParticleEventSequence@@QBE?AV?$CMinMax@UD3DXVECTOR3@@@@XZ",
           "size": "36",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: class CMinMax<struct D3DXVECTOR3> __thiscall CParticleEventSequence::GetSpawnDir(void) const"
           },
@@ -5643,6 +5665,7 @@
         {
           "name": "?SetSpawnDir@CParticleEventSequence@@QAEXABV?$CMinMax@UD3DXVECTOR3@@@@@Z",
           "size": "24",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEventSequence::SetSpawnDir(class CMinMax<struct D3DXVECTOR3> const &)"
           },
@@ -5651,6 +5674,7 @@
         {
           "name": "?GetTextureFilename@CParticleEventSequence@@QBE?AV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@XZ",
           "size": "302",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: class std::basic_string<char, struct std::char_traits<char>, class std::allocator<char> > __thiscall CParticleEventSequence::GetTextureFilename(void) const"
           },
@@ -5659,6 +5683,7 @@
         {
           "name": "?GetTexture@CParticleEventSequence@@QBEPAUIDirect3DTexture8@@XZ",
           "size": "7",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: struct IDirect3DTexture8* __thiscall CParticleEventSequence::GetTexture(void) const"
           },
@@ -5676,6 +5701,7 @@
         {
           "name": "??0CParticleEventSequence@@QAE@ABV0@@Z",
           "size": "928",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: __thiscall CParticleEventSequence::CParticleEventSequence(class CParticleEventSequence const &)"
           },
@@ -5684,6 +5710,7 @@
         {
           "name": "??4CParticleEventSequence@@QAEAAV0@ABV0@@Z",
           "size": "1026",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: class CParticleEventSequence & __thiscall CParticleEventSequence::operator=(class CParticleEventSequence const &)"
           },
@@ -5692,6 +5719,7 @@
         {
           "name": "??_ECParticleEventSequence@@UAEPAXI@Z",
           "size": "87",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: virtual void * __thiscall CParticleEventSequence::`vector deleting destructor'(unsigned int)"
           },
@@ -5700,7 +5728,7 @@
         {
           "name": "??0CParticleEventSequence@@QAE@XZ",
           "size": "476",
-          "fuzzy_match_percent": 4.873016,
+          "fuzzy_match_percent": 87.96032,
           "metadata": {
             "demangled_name": "public: __thiscall CParticleEventSequence::CParticleEventSequence(void)"
           },
@@ -5709,7 +5737,7 @@
         {
           "name": "??1CParticleEventSequence@@UAE@XZ",
           "size": "235",
-          "fuzzy_match_percent": 1.2307693,
+          "fuzzy_match_percent": 33.015385,
           "metadata": {
             "demangled_name": "public: virtual __thiscall CParticleEventSequence::~CParticleEventSequence(void)"
           },
@@ -5761,12 +5789,20 @@
           "address": "5450"
         },
         {
+          "name": "?InvalidateDeviceObjects@CParticleEventSequence@@QAEJXZ",
+          "size": "3",
+          "metadata": {
+            "demangled_name": "public: long __thiscall CParticleEventSequence::InvalidateDeviceObjects(void)"
+          },
+          "address": "5809"
+        },
+        {
           "name": "?SetTexture@CParticleEventSequence@@QAEXPBD@Z",
           "size": "224",
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEventSequence::SetTexture(char const *)"
           },
-          "address": "5809"
+          "address": "5812"
         },
         {
           "name": "?Restore@CParticleEventSequence@@QAEXXZ",
@@ -5775,7 +5811,7 @@
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEventSequence::Restore(void)"
           },
-          "address": "6033"
+          "address": "6036"
         },
         {
           "name": "?CreateNewParticle@CParticleEventSequence@@QAEXUD3DXVECTOR3@@@Z",
@@ -5783,7 +5819,7 @@
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEventSequence::CreateNewParticle(struct D3DXVECTOR3)"
           },
-          "address": "6386"
+          "address": "6389"
         },
         {
           "name": "?RunEvents@CParticleEventSequence@@QAEXAAVCParticle@@@Z",
@@ -5791,7 +5827,7 @@
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEventSequence::RunEvents(class CParticle &)"
           },
-          "address": "6691"
+          "address": "6694"
         },
         {
           "name": "?Update@CParticleEventSequence@@QAEXMMUD3DXVECTOR3@@0@Z",
@@ -5799,7 +5835,7 @@
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEventSequence::Update(float, float, struct D3DXVECTOR3, struct D3DXVECTOR3)"
           },
-          "address": "6843"
+          "address": "6846"
         },
         {
           "name": "?SetPosition@CParticleEventSequence@@QAEXUD3DXVECTOR3@@@Z",
@@ -5807,7 +5843,7 @@
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEventSequence::SetPosition(struct D3DXVECTOR3)"
           },
-          "address": "7736"
+          "address": "7739"
         },
         {
           "name": "?Render@CParticleEventSequence@@QAEXPAUIDirect3DVertexBuffer8@@HUD3DXMATRIX@@@Z",
@@ -5816,7 +5852,7 @@
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEventSequence::Render(struct IDirect3DVertexBuffer8*, int, struct D3DXMATRIX)"
           },
-          "address": "7823"
+          "address": "7826"
         }
       ],
       "metadata": {
@@ -12269,18 +12305,18 @@
     {
       "name": "me2/cMagBillboard",
       "measures": {
-        "fuzzy_match_percent": 2.276332,
-        "total_code": "5970",
+        "fuzzy_match_percent": 2.2578006,
+        "total_code": "6019",
         "matched_data_percent": 100.0,
-        "total_functions": 39,
+        "total_functions": 42,
         "complete_data_percent": 100.0,
         "total_units": 1
       },
       "sections": [
         {
           "name": ".text",
-          "size": "5970",
-          "fuzzy_match_percent": 2.276332,
+          "size": "6019",
+          "fuzzy_match_percent": 2.2578006,
           "metadata": {}
         }
       ],
@@ -12313,12 +12349,28 @@
           "address": "20"
         },
         {
+          "name": "?SetRotationPitch@cMagBillboard@@QAEXM@Z",
+          "size": "13",
+          "metadata": {
+            "demangled_name": "public: void __thiscall cMagBillboard::SetRotationPitch(float)"
+          },
+          "address": "33"
+        },
+        {
+          "name": "?SetRotationRoll@cMagBillboard@@QAEXM@Z",
+          "size": "13",
+          "metadata": {
+            "demangled_name": "public: void __thiscall cMagBillboard::SetRotationRoll(float)"
+          },
+          "address": "46"
+        },
+        {
           "name": "?SetPosition@cMagBillboard@@QAEXUD3DXVECTOR3@@@Z",
           "size": "29",
           "metadata": {
             "demangled_name": "public: void __thiscall cMagBillboard::SetPosition(struct D3DXVECTOR3)"
           },
-          "address": "33"
+          "address": "59"
         },
         {
           "name": "?GetRotationYaw@cMagBillboard@@QAEMXZ",
@@ -12327,7 +12379,7 @@
           "metadata": {
             "demangled_name": "public: float __thiscall cMagBillboard::GetRotationYaw(void)"
           },
-          "address": "62"
+          "address": "88"
         },
         {
           "name": "?GetRotationPitch@cMagBillboard@@QAEMXZ",
@@ -12336,7 +12388,7 @@
           "metadata": {
             "demangled_name": "public: float __thiscall cMagBillboard::GetRotationPitch(void)"
           },
-          "address": "69"
+          "address": "95"
         },
         {
           "name": "?GetPosition@cMagBillboard@@UAE?AUD3DXVECTOR3@@XZ",
@@ -12344,7 +12396,7 @@
           "metadata": {
             "demangled_name": "public: virtual struct D3DXVECTOR3 __thiscall cMagBillboard::GetPosition(void)"
           },
-          "address": "76"
+          "address": "102"
         },
         {
           "name": "?GetZPosition@cMagBillboard@@QAEMXZ",
@@ -12353,7 +12405,7 @@
           "metadata": {
             "demangled_name": "public: float __thiscall cMagBillboard::GetZPosition(void)"
           },
-          "address": "109"
+          "address": "135"
         },
         {
           "name": "?GetXPosition@cMagBillboard@@QAEMXZ",
@@ -12362,7 +12414,7 @@
           "metadata": {
             "demangled_name": "public: float __thiscall cMagBillboard::GetXPosition(void)"
           },
-          "address": "116"
+          "address": "142"
         },
         {
           "name": "?SetZPosition@cMagBillboard@@QAEXM@Z",
@@ -12371,7 +12423,7 @@
           "metadata": {
             "demangled_name": "public: void __thiscall cMagBillboard::SetZPosition(float)"
           },
-          "address": "123"
+          "address": "149"
         },
         {
           "name": "?SetXPosition@cMagBillboard@@QAEXM@Z",
@@ -12380,7 +12432,7 @@
           "metadata": {
             "demangled_name": "public: void __thiscall cMagBillboard::SetXPosition(float)"
           },
-          "address": "136"
+          "address": "162"
         },
         {
           "name": "?SetBlendAlpha@cMagBillboard@@QAEX_N@Z",
@@ -12389,7 +12441,7 @@
           "metadata": {
             "demangled_name": "public: void __thiscall cMagBillboard::SetBlendAlpha(bool)"
           },
-          "address": "149"
+          "address": "175"
         },
         {
           "name": "?GetWorldMat@cMagBillboard@@UAE?AUD3DXMATRIX@@XZ",
@@ -12397,7 +12449,7 @@
           "metadata": {
             "demangled_name": "public: virtual struct D3DXMATRIX __thiscall cMagBillboard::GetWorldMat(void)"
           },
-          "address": "169"
+          "address": "195"
         },
         {
           "name": "?EnableFrustum@cMagBillboard@@QAEX_N@Z",
@@ -12406,7 +12458,7 @@
           "metadata": {
             "demangled_name": "public: void __thiscall cMagBillboard::EnableFrustum(bool)"
           },
-          "address": "195"
+          "address": "221"
         },
         {
           "name": "??0cMagBillboard@@QAE@ABV0@@Z",
@@ -12414,7 +12466,7 @@
           "metadata": {
             "demangled_name": "public: __thiscall cMagBillboard::cMagBillboard(class cMagBillboard const &)"
           },
-          "address": "208"
+          "address": "234"
         },
         {
           "name": "??4cMagBillboard@@QAEAAV0@ABV0@@Z",
@@ -12422,7 +12474,7 @@
           "metadata": {
             "demangled_name": "public: class cMagBillboard & __thiscall cMagBillboard::operator=(class cMagBillboard const &)"
           },
-          "address": "1123"
+          "address": "1149"
         },
         {
           "name": "??_EcMagBillboard@@UAEPAXI@Z",
@@ -12430,7 +12482,7 @@
           "metadata": {
             "demangled_name": "public: virtual void * __thiscall cMagBillboard::`vector deleting destructor'(unsigned int)"
           },
-          "address": "2190"
+          "address": "2216"
         },
         {
           "name": "?Restore@cMagBillboard@@QAEXXZ",
@@ -12438,7 +12490,15 @@
           "metadata": {
             "demangled_name": "public: void __thiscall cMagBillboard::Restore(void)"
           },
-          "address": "2277"
+          "address": "2303"
+        },
+        {
+          "name": "?SetScale@cMagBillboard@@QAEXUD3DXVECTOR2@@@Z",
+          "size": "23",
+          "metadata": {
+            "demangled_name": "public: void __thiscall cMagBillboard::SetScale(struct D3DXVECTOR2)"
+          },
+          "address": "2304"
         },
         {
           "name": "?InitDeviceDx@cMagBillboard@@QAEXPAVcMagGameObject@@@Z",
@@ -12446,7 +12506,7 @@
           "metadata": {
             "demangled_name": "public: void __thiscall cMagBillboard::InitDeviceDx(class cMagGameObject *)"
           },
-          "address": "2278"
+          "address": "2327"
         },
         {
           "name": "??0cMagBillboard@@QAE@XZ",
@@ -12455,7 +12515,7 @@
           "metadata": {
             "demangled_name": "public: __thiscall cMagBillboard::cMagBillboard(void)"
           },
-          "address": "2281"
+          "address": "2330"
         },
         {
           "name": "??1cMagBillboard@@UAE@XZ",
@@ -12464,7 +12524,7 @@
           "metadata": {
             "demangled_name": "public: virtual __thiscall cMagBillboard::~cMagBillboard(void)"
           },
-          "address": "2626"
+          "address": "2675"
         },
         {
           "name": "?SetTexture@cMagBillboard@@QAEXPAD@Z",
@@ -12473,7 +12533,7 @@
           "metadata": {
             "demangled_name": "public: void __thiscall cMagBillboard::SetTexture(char *)"
           },
-          "address": "2883"
+          "address": "2932"
         },
         {
           "name": "?Render@cMagBillboard@@QAEXUD3DXMATRIX@@@Z",
@@ -12481,7 +12541,7 @@
           "metadata": {
             "demangled_name": "public: void __thiscall cMagBillboard::Render(struct D3DXMATRIX)"
           },
-          "address": "2912"
+          "address": "2961"
         },
         {
           "name": "?AddFrame@cMagBillboard@@QAE_NPADM@Z",
@@ -12490,7 +12550,7 @@
           "metadata": {
             "demangled_name": "public: bool __thiscall cMagBillboard::AddFrame(char *, float)"
           },
-          "address": "3306"
+          "address": "3355"
         },
         {
           "name": "?GetCurFrame@cMagBillboard@@QAEHXZ",
@@ -12499,7 +12559,7 @@
           "metadata": {
             "demangled_name": "public: int __thiscall cMagBillboard::GetCurFrame(void)"
           },
-          "address": "3965"
+          "address": "4014"
         },
         {
           "name": "?EnableRendering@cMagBillboard@@QAEX_N@Z",
@@ -12508,7 +12568,7 @@
           "metadata": {
             "demangled_name": "public: void __thiscall cMagBillboard::EnableRendering(bool)"
           },
-          "address": "4080"
+          "address": "4129"
         },
         {
           "name": "?OnUpdate_@cMagBillboard@@UAEXXZ",
@@ -12517,7 +12577,7 @@
           "metadata": {
             "demangled_name": "public: virtual void __thiscall cMagBillboard::OnUpdate_(void)"
           },
-          "address": "4093"
+          "address": "4142"
         },
         {
           "name": "?OnRender@cMagBillboard@@UAEXXZ",
@@ -12526,7 +12586,7 @@
           "metadata": {
             "demangled_name": "public: virtual void __thiscall cMagBillboard::OnRender(void)"
           },
-          "address": "5059"
+          "address": "5108"
         },
         {
           "name": "?EnableAnim@cMagBillboard@@QAEX_N@Z",
@@ -12535,7 +12595,7 @@
           "metadata": {
             "demangled_name": "public: void __thiscall cMagBillboard::EnableAnim(bool)"
           },
-          "address": "5406"
+          "address": "5455"
         },
         {
           "name": "?Enable3Axis@cMagBillboard@@QAEX_N@Z",
@@ -12544,7 +12604,7 @@
           "metadata": {
             "demangled_name": "public: void __thiscall cMagBillboard::Enable3Axis(bool)"
           },
-          "address": "5429"
+          "address": "5478"
         },
         {
           "name": "?SetUpMode@cMagBillboard@@QAEX_N@Z",
@@ -12553,7 +12613,7 @@
           "metadata": {
             "demangled_name": "public: void __thiscall cMagBillboard::SetUpMode(bool)"
           },
-          "address": "5442"
+          "address": "5491"
         },
         {
           "name": "?SetAlpha@cMagBillboard@@QAEXKK@Z",
@@ -12562,7 +12622,7 @@
           "metadata": {
             "demangled_name": "public: void __thiscall cMagBillboard::SetAlpha(unsigned long, unsigned long)"
           },
-          "address": "5455"
+          "address": "5504"
         },
         {
           "name": "?TestDistance@cMagBillboard@@QAE_NM@Z",
@@ -12570,7 +12630,7 @@
           "metadata": {
             "demangled_name": "public: bool __thiscall cMagBillboard::TestDistance(float)"
           },
-          "address": "5485"
+          "address": "5534"
         },
         {
           "name": "?CalculateVectorMinMax@cMagBillboard@@QAEXXZ",
@@ -12579,7 +12639,7 @@
           "metadata": {
             "demangled_name": "public: void __thiscall cMagBillboard::CalculateVectorMinMax(void)"
           },
-          "address": "5613"
+          "address": "5662"
         },
         {
           "name": "?GetBoundingBox@cMagBillboard@@UAEXAAUD3DXVECTOR3@@0H@Z",
@@ -12587,7 +12647,7 @@
           "metadata": {
             "demangled_name": "public: virtual void __thiscall cMagBillboard::GetBoundingBox(struct D3DXVECTOR3&, struct D3DXVECTOR3&, int)"
           },
-          "address": "5846"
+          "address": "5895"
         },
         {
           "name": "?GetTransformMatrix@cMagBillboard@@UAE?AUD3DXMATRIX@@XZ",
@@ -12595,7 +12655,7 @@
           "metadata": {
             "demangled_name": "public: virtual struct D3DXMATRIX __thiscall cMagBillboard::GetTransformMatrix(void)"
           },
-          "address": "5911"
+          "address": "5960"
         },
         {
           "name": "?EnableZBuffeWrite@cMagBillboard@@QAE_NXZ",
@@ -12604,7 +12664,7 @@
           "metadata": {
             "demangled_name": "public: bool __thiscall cMagBillboard::EnableZBuffeWrite(void)"
           },
-          "address": "5937"
+          "address": "5986"
         },
         {
           "name": "?EnableZBuffeWrite@cMagBillboard@@QAEX_N@Z",
@@ -12613,7 +12673,7 @@
           "metadata": {
             "demangled_name": "public: void __thiscall cMagBillboard::EnableZBuffeWrite(bool)"
           },
-          "address": "5944"
+          "address": "5993"
         },
         {
           "name": "?SetHandlerObject@cMagBillboard@@QAEXPAVcMagGameObject@@@Z",
@@ -12622,7 +12682,7 @@
           "metadata": {
             "demangled_name": "public: void __thiscall cMagBillboard::SetHandlerObject(class cMagGameObject *)"
           },
-          "address": "5957"
+          "address": "6006"
         }
       ],
       "metadata": {
@@ -13460,14 +13520,14 @@
     {
       "name": "me2/cMagGameObject",
       "measures": {
-        "fuzzy_match_percent": 74.26139,
+        "fuzzy_match_percent": 74.27067,
         "total_code": "32349",
-        "matched_code": "10741",
-        "matched_code_percent": 33.2035,
+        "matched_code": "10744",
+        "matched_code_percent": 33.212772,
         "matched_data_percent": 100.0,
         "total_functions": 148,
-        "matched_functions": 105,
-        "matched_functions_percent": 70.945946,
+        "matched_functions": 106,
+        "matched_functions_percent": 71.62162,
         "complete_data_percent": 100.0,
         "total_units": 1
       },
@@ -13475,7 +13535,7 @@
         {
           "name": ".text",
           "size": "32347",
-          "fuzzy_match_percent": 74.26139,
+          "fuzzy_match_percent": 74.27067,
           "metadata": {}
         }
       ],
@@ -14797,10 +14857,11 @@
           "address": "32341"
         },
         {
-          "name": "?GetShadowType@cMagKernel@@UAEHXZ",
+          "name": "?GetDXVersion@cMagGameObject@@QAEKXZ",
           "size": "3",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
-            "demangled_name": "public: virtual int __thiscall cMagKernel::GetShadowType(void)"
+            "demangled_name": "public: unsigned long __thiscall cMagGameObject::GetDXVersion(void)"
           },
           "address": "32344"
         }
@@ -14897,22 +14958,22 @@
     {
       "name": "me2/cMagKernel",
       "measures": {
-        "fuzzy_match_percent": 98.74096,
-        "total_code": "5833",
+        "fuzzy_match_percent": 98.6902,
+        "total_code": "5836",
         "matched_code": "5566",
-        "matched_code_percent": 95.42259,
+        "matched_code_percent": 95.37354,
         "matched_data_percent": 100.0,
-        "total_functions": 113,
+        "total_functions": 114,
         "matched_functions": 79,
-        "matched_functions_percent": 69.91151,
+        "matched_functions_percent": 69.29824,
         "complete_data_percent": 100.0,
         "total_units": 1
       },
       "sections": [
         {
           "name": ".text",
-          "size": "5781",
-          "fuzzy_match_percent": 98.74096,
+          "size": "5784",
+          "fuzzy_match_percent": 98.6902,
           "metadata": {}
         }
       ],
@@ -15900,6 +15961,14 @@
             "demangled_name": "public: virtual void __thiscall cMagKernel::OnInputKey(int, bool)"
           },
           "address": "5778"
+        },
+        {
+          "name": "?GetShadowType@cMagKernel@@UAEHXZ",
+          "size": "3",
+          "metadata": {
+            "demangled_name": "public: virtual int __thiscall cMagKernel::GetShadowType(void)"
+          },
+          "address": "5781"
         }
       ],
       "metadata": {
@@ -35449,16 +35518,16 @@
       "id": "Engine",
       "name": "Engine",
       "measures": {
-        "fuzzy_match_percent": 39.816956,
-        "total_code": "550173",
-        "matched_code": "140626",
-        "matched_code_percent": 25.560322,
+        "fuzzy_match_percent": 40.523933,
+        "total_code": "550228",
+        "matched_code": "144133",
+        "matched_code_percent": 26.19514,
         "matched_data_percent": 100.0,
-        "total_functions": 2441,
-        "matched_functions": 1197,
-        "matched_functions_percent": 49.03728,
+        "total_functions": 2446,
+        "matched_functions": 1236,
+        "matched_functions_percent": 50.531483,
         "complete_code": "36406",
-        "complete_code_percent": 6.6171913,
+        "complete_code_percent": 6.61653,
         "complete_data_percent": 100.0,
         "total_units": 119,
         "complete_units": 17
