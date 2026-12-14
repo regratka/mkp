@@ -271,8 +271,10 @@
 ?RemoveObject@cMagSprite@@UAEX_N@Z;cMagSprite::RemoveObject;0x1000ff80;0xd;__thiscall;;void;cMagSprite*;bool
 ?RemoveObject@cMagBillboard@@UAEX_N@Z;cMagBillboard::RemoveObject;0x1000ff80;0xd;__thiscall;;void;cMagBillboard*;bool
 ?SetRotationYaw@cMagBillboard@@QAEXM@Z;cMagBillboard::SetRotationYaw;0x1000ff90;0xd;__thiscall;;void;cMagBillboard*;float
-?SetRotationPitch@cMagBillboard@@QAEXM@Z;CParticleEventSequence::SetLoops;0x1000ffa0;0xd;__thiscall;;void;CParticleEventSequence*;int
-?SetRotationRoll@cMagBillboard@@QAEXM@Z;CParticleEventSequence::SetLoop;0x1000ffb0;0xd;__thiscall;;void;CParticleEventSequence*;int
+?SetLoops@CParticleEventSequence@@QAEXH@Z;CParticleEventSequence::SetLoops;0x1000ffa0;0xd;__thiscall;;void;CParticleEventSequence*;int
+?SetRotationPitch@cMagBillboard@@QAEXM@Z;cMagBillboard::SetRotationPitch;0x1000ffa0;0xd;__thiscall;;void;cMagBillboard*;int
+?SetLoop@CParticleEventSequence@@QAEXH@Z;CParticleEventSequence::SetLoop;0x1000ffb0;0xd;__thiscall;;void;CParticleEventSequence*;int
+?SetRotationRoll@cMagBillboard@@QAEXM@Z;cMagBillboard::SetRotationRoll;0x1000ffb0;0xd;__thiscall;;void;cMagBillboard*;int
 ?SetPosition@cMagBillboard@@QAEXUD3DXVECTOR3@@@Z;cMagBillboard::SetPosition;0x1000ffc0;0x1d;__thiscall;;void;cMagBillboard*;uint;uint;uint
 ?GetRotationYaw@cMagBillboard@@QAEMXZ;cMagBillboard::GetRotationYaw;0x1000ffe0;0x7;__thiscall;;float;cMagBillboard*
 ?GetRotationPitch@cMagBillboard@@QAEMXZ;cMagBillboard::GetRotationPitch;0x1000fff0;0x7;__thiscall;;float;cMagBillboard*
@@ -732,8 +734,9 @@
 ??0CParticleEvent_EventTimer@@QAE@ABV0@@Z;CParticleEvent_EventTimer::CParticleEvent_EventTimer;0x1001f450;0x135;__thiscall;;uchar;CParticleEvent_EventTimer*;CParticleEvent_EventTimer*
 ??1CParticleEvent_EventTimer@@UAE@XZ;CParticleEvent_EventTimer::~CParticleEvent_EventTimer;0x1001f590;0x5b;__thiscall;;void;CParticleEvent_EventTimer*
 ??_ECParticleEvent_EventTimer@@UAEPAXI@Z;CParticleEvent_EventTimer::scalar_destructor;0x1001f5f0;0x57;__thiscall;;CParticleEvent_EventTimer*;CParticleEvent_EventTimer*;uchar
-?GetLifetime@CParticleEventSequence@@QBE?AV?$CMinMax@M@@XZ;CParticleEventSequence::GetLifetime;0x1001f650;0x22;__thiscall;;CMinMax<float>;CParticleEventSequence*;uint*
-?SetScale@cMagBillboard@@QAEXUD3DXVECTOR2@@@Z;CParticleEventSequence::SetLifetime;0x1001f680;0x17;__thiscall;;void;CParticleEventSequence*;uint;uint
+?GetLifetime@CParticleEventSequence@@QBE?AV?$CMinMax@M@@XZ;CParticleEventSequence::GetLifetime;0x1001f650;0x22;__thiscall;;CMinMax<float>;CParticleEventSequence*
+?SetLifetime@CParticleEventSequence@@QAEXV?$CMinMax@M@@@Z;CParticleEventSequence::SetLifetime;0x1001f680;0x17;__thiscall;;void;CParticleEventSequence*;CMinMax<float>
+?SetScale@cMagBillboard@@QAEXUD3DXVECTOR2@@@Z;cMagBillboard::SetScale;0x1001f680;0x17;__thiscall;;void;CParticleEventSequence*;D3DXVECTOR2
 ?GetSrcBlendMode@CParticleEventSequence@@QBEHXZ;CParticleEventSequence::GetSrcBlendMode;0x1001f6a0;0x7;__thiscall;;int;CParticleEventSequence*
 ?SetSrcBlendMode@CParticleEventSequence@@QAEXH@Z;CParticleEventSequence::SetSrcBlendMode;0x1001f6b0;0xd;__thiscall;;void;CParticleEventSequence*;int
 ?GetDestBlendMode@CParticleEventSequence@@QBEHXZ;CParticleEventSequence::GetDestBlendMode;0x1001f6c0;0x7;__thiscall;;int;CParticleEventSequence*
@@ -2423,7 +2426,9 @@
 ?CreateFadeLists@CParticleEventSequence@@QAEXXZ;CParticleEventSequence::CreateFadeLists;0x1006cc60;0x77;__thiscall;;void;CParticleEventSequence*
 ?NailDownRandomTimes@CParticleEventSequence@@QAEXXZ;CParticleEventSequence::NailDownRandomTimes;0x1006cce0;0x7b;__thiscall;;void;CParticleEventSequence*
 ?RestoreDeviceObjects@CParticleEventSequence@@QAEJPAUIDirect3DDevice8@@@Z;CParticleEventSequence::RestoreDeviceObjects;0x1006cd60;0x167;__thiscall;;long;CParticleEventSequence*;IDirect3DDevice8*
-?GetShadowType@cMagKernel@@UAEHXZ;cMagGameObject::GetDXVersion;0x1006ced0;0x3;__thiscall;;ulong;cMagGameObject*
+?GetDXVersion@cMagGameObject@@QAEKXZ;cMagGameObject::GetDXVersion;0x1006ced0;0x3;__thiscall;;ulong;cMagGameObject*
+?GetShadowType@cMagKernel@@UAEHXZ;cMagKernel::GetShadowType;0x1006ced0;0x3;__thiscall;;int;cMagKernel*
+?InvalidateDeviceObjects@CParticleEventSequence@@QAEJXZ;CParticleEventSequence::InvalidateDeviceObjects;0x1006ced0;0x3;__thiscall;;long;CParticleEventSequence*
 ?SetTexture@CParticleEventSequence@@QAEXPBD@Z;CParticleEventSequence::SetTexture;0x1006cee0;0xe0;__thiscall;;void;CParticleEventSequence*;char*
 ?Restore@CParticleEventSequence@@QAEXXZ;CParticleEventSequence::Restore;0x1006cfc0;0x161;__thiscall;;void;CParticleEventSequence*
 ?CreateNewParticle@CParticleEventSequence@@QAEXUD3DXVECTOR3@@@Z;CParticleEventSequence::CreateNewParticle;0x1006d130;0x131;__thiscall;;void;CParticleEventSequence*;float;float;float
