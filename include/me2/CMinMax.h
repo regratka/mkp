@@ -7,7 +7,7 @@ public:
     T min;
     T max;
 
-    CMinMax(T minVal, T maxVal) {
+    CMinMax(T minVal = T(), T maxVal = T()) {
         min = minVal;
         max = maxVal;
     }

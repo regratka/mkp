@@ -38,12 +38,12 @@ void MagTextureMgr::RestoreTextures() {
 }
 
 /* 10086810-1008699D 0018D	*/
-uchar MagTextureMgr::GetTexture(char* param_1, _D3DXIMAGE_INFO* param_2) {
+IDirect3DTexture8* MagTextureMgr::GetTexture(char* param_1, _D3DXIMAGE_INFO* param_2) {
 	return 0;
 }
 
 /* 100869A0-10086B13 00173	*/
-IDirect3DTexture8* MagTextureMgr::GetTexture(char const* param_1) {
+IDirect3DTexture8* MagTextureMgr::GetTexture(char* param_1) {
 	return 0;
 }
 

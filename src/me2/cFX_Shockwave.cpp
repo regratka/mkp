@@ -27,7 +27,7 @@ HRESULT cFX_Shockwave::RestoreDeviceObjects(char const* param_1, float param_2, 
 		return E_FAIL;
 	}
 
-	this->texture = MagTextureMgr::getInstance()->GetTexture(param_1);
+	this->texture = MagTextureMgr::getInstance()->GetTexture(const_cast<char*>(param_1));
 	this->verticesAmount = param_4 * sizeof(MAGVERTEX); // liczba sekcji * liczba wierzchołków w sekcji
 	HRESULT result = this->engine->CreateVertexBuffer(verticesAmount * 36, D3DUSAGE_WRITEONLY, D3DFVF_TEX1 | D3DFVF_DIFFUSE | D3DFVF_XYZ, 
 		D3DPOOL_MANAGED, &this->vertexBuffer);

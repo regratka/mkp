@@ -4,6 +4,8 @@
 #include <globals.h>
 #include "cMagUtility.h"
 
+class CParticleEvent;
+
 class DLLEXPORT CParticle : public cMagUtility {
 public:
 
@@ -59,7 +61,7 @@ public:
 	}
 
 public:
-	/* 0xd4c */ float unk_d4c;
+	/* 0xd4c */ std::vector<CParticleEvent*>::iterator unk_d4c;
 	/* 0xd50 */ float unk_d50;
 	/* 0xd54 */ float unk_d54;
 	/* 0xd58 */ float unk_d58;

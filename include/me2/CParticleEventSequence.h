@@ -4,9 +4,7 @@
 #include <globals.h>
 
 #include "CParticleEvent.h"
-
-template <typename T>   
-class CRecyclingArrayDyn;
+#include "CRecyclingArrayDyn.h"
 
 class DLLEXPORT CParticleEventSequence : public cMagUtility {
 public:
@@ -92,6 +90,9 @@ public:
 
 	/* 1001FA40-1001FA51 00011	*/
 	int GetNumActiveParticles() {
+		if (particlesArray != NULL) {
+			return particlesArray->size;
+		}
 		return 0;
 	}
 
@@ -193,6 +194,8 @@ public:
 
 	/* 1001FD20-1001FD59 00039	*/
 	void DeleteAllParticles() {
+		particlesArray->Delete();
+		unk_e38 = 0;
 	}
 
 	/* 1006C5E0 */ CParticleEventSequence();
@@ -201,13 +204,14 @@ public:
 	/* 1006CA10 */ void SortEvents();
 	/* 1006CC60 */ void CreateFadeLists();
 	/* 1006CCE0 */ void NailDownRandomTimes();
-	/* 1006CD60 */ long RestoreDeviceObjects(IDirect3DDevice8* param_1);
-	/* 1006CEE0 */ void SetTexture(char* param_1);
+	/* 1006CD60 */ HRESULT RestoreDeviceObjects(IDirect3DDevice8* param_1);
+	/* 1006CED0 */ HRESULT InvalidateDeviceObjects();
+	/* 1006CEE0 */ void SetTexture(char const* param_1);
 	/* 1006CFC0 */ void Restore();
 	/* 1006D130 */ void CreateNewParticle(float param_1, float param_2, float param_3);
-	/* 1006D270 */ void RunEvents(CParticle* param_1);
+	/* 1006D270 */ void RunEvents(CParticle& param_1);
 	/* 1006D310 */ void Update(uint param_1, float param_2, float param_3, float param_4, float param_5, float param_6, float param_7, float param_8);
-	/* 1006D790 */ void SetPosition(uint param_1, uint param_2, uint param_3);
+	/* 1006D790 */ void SetPosition(D3DXVECTOR3 param_1);
 	/* 1006D7F0 */ void Render(IDirect3DVertexBuffer8* param_1, int param_2, D3DXMATRIX param_3);
 
 private:
@@ -245,7 +249,6 @@ private:
 	/* 0xe4c */ float unk_e4c;
 	/* 0xe50 */ IDirect3DVertexBuffer8* vertexBuffer2;
 	/* 0xe54 */ char textureName[255];
-
 };
 
 STATIC_ASSERT(sizeof(CParticleEventSequence) == 0xf54);

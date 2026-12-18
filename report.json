@@ -1,15 +1,15 @@
 {
   "measures": {
-    "fuzzy_match_percent": 34.84322,
-    "total_code": "769496",
-    "matched_code": "186882",
-    "matched_code_percent": 24.286287,
+    "fuzzy_match_percent": 35.175854,
+    "total_code": "769667",
+    "matched_code": "188525",
+    "matched_code_percent": 24.494358,
     "matched_data_percent": 100.0,
-    "total_functions": 3603,
-    "matched_functions": 1619,
-    "matched_functions_percent": 44.934776,
+    "total_functions": 3605,
+    "matched_functions": 1630,
+    "matched_functions_percent": 45.214977,
     "complete_code": "76122",
-    "complete_code_percent": 9.892448,
+    "complete_code_percent": 9.890251,
     "complete_data_percent": 100.0,
     "total_units": 217,
     "complete_units": 52
@@ -5345,22 +5345,22 @@
     {
       "name": "me2/CParticleEventSequence",
       "measures": {
-        "fuzzy_match_percent": 35.006905,
-        "total_code": "11526",
-        "matched_code": "3504",
-        "matched_code_percent": 30.400833,
+        "fuzzy_match_percent": 56.847027,
+        "total_code": "11697",
+        "matched_code": "5147",
+        "matched_code_percent": 44.002735,
         "matched_data_percent": 100.0,
-        "total_functions": 55,
-        "matched_functions": 38,
-        "matched_functions_percent": 69.09091,
+        "total_functions": 57,
+        "matched_functions": 49,
+        "matched_functions_percent": 85.96491,
         "complete_data_percent": 100.0,
         "total_units": 1
       },
       "sections": [
         {
           "name": ".text",
-          "size": "11526",
-          "fuzzy_match_percent": 35.006905,
+          "size": "11697",
+          "fuzzy_match_percent": 56.847027,
           "metadata": {}
         }
       ],
@@ -5512,7 +5512,7 @@
         {
           "name": "?GetNumActiveParticles@CParticleEventSequence@@QAEHXZ",
           "size": "17",
-          "fuzzy_match_percent": 28.571428,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: int __thiscall CParticleEventSequence::GetNumActiveParticles(void)"
           },
@@ -5692,7 +5692,7 @@
         {
           "name": "?DeleteAllParticles@CParticleEventSequence@@QAEXXZ",
           "size": "57",
-          "fuzzy_match_percent": 5.882353,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEventSequence::DeleteAllParticles(void)"
           },
@@ -5737,7 +5737,7 @@
         {
           "name": "??1CParticleEventSequence@@UAE@XZ",
           "size": "235",
-          "fuzzy_match_percent": 33.015385,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: virtual __thiscall CParticleEventSequence::~CParticleEventSequence(void)"
           },
@@ -5746,7 +5746,7 @@
         {
           "name": "?Reset@CParticleEventSequence@@QAEXXZ",
           "size": "338",
-          "fuzzy_match_percent": 1.0752689,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEventSequence::Reset(void)"
           },
@@ -5755,7 +5755,7 @@
         {
           "name": "?SortEvents@CParticleEventSequence@@QAEXXZ",
           "size": "581",
-          "fuzzy_match_percent": 0.4608295,
+          "fuzzy_match_percent": 95.576035,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEventSequence::SortEvents(void)"
           },
@@ -5764,7 +5764,7 @@
         {
           "name": "?CreateFadeLists@CParticleEventSequence@@QAEXXZ",
           "size": "119",
-          "fuzzy_match_percent": 2.173913,
+          "fuzzy_match_percent": 79.67391,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEventSequence::CreateFadeLists(void)"
           },
@@ -5773,7 +5773,7 @@
         {
           "name": "?NailDownRandomTimes@CParticleEventSequence@@QAEXXZ",
           "size": "123",
-          "fuzzy_match_percent": 2.7777777,
+          "fuzzy_match_percent": 73.0,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEventSequence::NailDownRandomTimes(void)"
           },
@@ -5782,7 +5782,7 @@
         {
           "name": "?RestoreDeviceObjects@CParticleEventSequence@@QAEJPAUIDirect3DDevice8@@@Z",
           "size": "359",
-          "fuzzy_match_percent": 1.7924528,
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: long __thiscall CParticleEventSequence::RestoreDeviceObjects(struct IDirect3DDevice8*)"
           },
@@ -5791,6 +5791,7 @@
         {
           "name": "?InvalidateDeviceObjects@CParticleEventSequence@@QAEJXZ",
           "size": "3",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: long __thiscall CParticleEventSequence::InvalidateDeviceObjects(void)"
           },
@@ -5799,6 +5800,7 @@
         {
           "name": "?SetTexture@CParticleEventSequence@@QAEXPBD@Z",
           "size": "224",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEventSequence::SetTexture(char const *)"
           },
@@ -5807,7 +5809,7 @@
         {
           "name": "?Restore@CParticleEventSequence@@QAEXXZ",
           "size": "353",
-          "fuzzy_match_percent": 0.9433962,
+          "fuzzy_match_percent": 96.169815,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEventSequence::Restore(void)"
           },
@@ -5824,6 +5826,7 @@
         {
           "name": "?RunEvents@CParticleEventSequence@@QAEXAAVCParticle@@@Z",
           "size": "152",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEventSequence::RunEvents(class CParticle &)"
           },
@@ -5840,6 +5843,7 @@
         {
           "name": "?SetPosition@CParticleEventSequence@@QAEXUD3DXVECTOR3@@@Z",
           "size": "87",
+          "fuzzy_match_percent": 100.0,
           "metadata": {
             "demangled_name": "public: void __thiscall CParticleEventSequence::SetPosition(struct D3DXVECTOR3)"
           },
@@ -5853,6 +5857,24 @@
             "demangled_name": "public: void __thiscall CParticleEventSequence::Render(struct IDirect3DVertexBuffer8*, int, struct D3DXMATRIX)"
           },
           "address": "7826"
+        },
+        {
+          "name": "??_G?$CRecyclingArrayDyn@VCParticle@@@@UAEPAXI@Z",
+          "size": "30",
+          "fuzzy_match_percent": 100.0,
+          "metadata": {
+            "demangled_name": "public: virtual void * __thiscall CRecyclingArrayDyn<class CParticle>::`scalar deleting destructor'(unsigned int)"
+          },
+          "address": "11526"
+        },
+        {
+          "name": "??1?$CRecyclingArrayDyn@VCParticle@@@@UAE@XZ",
+          "size": "141",
+          "fuzzy_match_percent": 100.0,
+          "metadata": {
+            "demangled_name": "public: virtual __thiscall CRecyclingArrayDyn<class CParticle>::~CRecyclingArrayDyn<class CParticle>(void)"
+          },
+          "address": "11556"
         }
       ],
       "metadata": {
@@ -10509,7 +10531,7 @@
     {
       "name": "me2/MagTextureMgr",
       "measures": {
-        "fuzzy_match_percent": 0.50931513,
+        "fuzzy_match_percent": 0.5759701,
         "total_code": "7895",
         "matched_data_percent": 100.0,
         "total_functions": 29,
@@ -10520,7 +10542,7 @@
         {
           "name": ".text",
           "size": "7895",
-          "fuzzy_match_percent": 0.50931513,
+          "fuzzy_match_percent": 0.5759701,
           "metadata": {}
         }
       ],
@@ -10594,6 +10616,7 @@
         {
           "name": "?GetTexture@MagTextureMgr@@QAEPAUIDirect3DTexture8@@PAD@Z",
           "size": "371",
+          "fuzzy_match_percent": 1.4184397,
           "metadata": {
             "demangled_name": "public: struct IDirect3DTexture8* __thiscall MagTextureMgr::GetTexture(char *)"
           },
@@ -35518,16 +35541,16 @@
       "id": "Engine",
       "name": "Engine",
       "measures": {
-        "fuzzy_match_percent": 40.523933,
-        "total_code": "550228",
-        "matched_code": "144133",
-        "matched_code_percent": 26.19514,
+        "fuzzy_match_percent": 40.987316,
+        "total_code": "550399",
+        "matched_code": "145776",
+        "matched_code_percent": 26.485516,
         "matched_data_percent": 100.0,
-        "total_functions": 2446,
-        "matched_functions": 1236,
-        "matched_functions_percent": 50.531483,
+        "total_functions": 2448,
+        "matched_functions": 1247,
+        "matched_functions_percent": 50.93954,
         "complete_code": "36406",
-        "complete_code_percent": 6.61653,
+        "complete_code_percent": 6.6144743,
         "complete_data_percent": 100.0,
         "total_units": 119,
         "complete_units": 17

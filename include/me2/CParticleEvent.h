@@ -66,7 +66,7 @@ public:
 	/* 1006B030 */ static void ProcessPropEqualsValue(CMinMax<D3DXVECTOR3>& param_1, CParticleEmitterToken*& param_2, CParticleEmitterToken*& param_3);
 	/* 1006B0B0 */ static void ProcessPropEqualsValue(CMinMax<D3DXCOLOR>& param_1, CParticleEmitterToken*& param_2, CParticleEmitterToken*& param_3);
 
-protected:
+public:
 	/* 0xd4c */ CParticleEvent* alphaParticleEvent;
 	/* 0xd50 */ CMinMax<float> timeRange;
 	/* 0xd58 */ float actualTime;
